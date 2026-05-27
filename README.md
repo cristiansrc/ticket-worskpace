@@ -1,1 +1,84 @@
-# ticket-worskpace
+# Ticket Blockchain Portal - Workspace
+
+Portal de venta de boletas en linea con tecnologia blockchain (Polygon) para la emision de tickets como NFTs.
+
+## Arquitectura
+
+El sistema sigue una arquitectura de microservicios con API Gateway, frontends separados y bounded contexts definidos segun DDD.
+
+```
+┌─────────────┐     ┌─────────────────────────────────────────────────────┐
+│  Comprador  │────▶│                                                     │
+└─────────────┘     │              Ticket Blockchain Portal                │
+                    │         (Gateway + Microservicios + Frontends)       │
+┌─────────────┐     │                                                     │
+│Administrador│────▶│                                                     │
+└─────────────┘     └──────────────────────┬──────────────────────────────┘
+                                           │
+                    ┌──────────────────────┼──────────────────────────────┐
+                    │                      │                              │
+              ┌─────▼─────┐        ┌──────▼──────┐        ┌──────────────▼──────────────┐
+              │  Keycloak  │        │Mercado Pago │        │     Polygon Network         │
+              │  (Auth)    │        │  (Pagos)    │        │     (Blockchain/NFTs)       │
+              └───────────┘        └─────────────┘        └─────────────────────────────┘
+```
+
+## Documentacion de Arquitectura
+
+Toda la documentacion enterprise se encuentra en `docs/architecture/`:
+
+| Documento | Descripcion |
+|-----------|-------------|
+| [System Landscape](docs/architecture/system-landscape.md) | Modelo C4 (Nivel 1 y 2), actores, sistemas externos, contenedores |
+| [Context Map](docs/architecture/context-map.md) | Bounded Contexts DDD, relaciones upstream/downstream, ACLs |
+| [Integration Map](docs/architecture/integration-map.md) | APIs, contratos, protocolos, variables de entorno, migraciones |
+| [Workspace Mapping](docs/architecture/workspace-mapping.md) | Mapeo de repositorios, owners, estado de cada proyecto |
+
+## Proyectos
+
+### Backend Services
+
+| Proyecto | Stack | Puerto | Estado |
+|----------|-------|--------|--------|
+| [gateway-ticket](projects/gateway-ticket) | Spring Cloud Gateway + Kotlin | 8180 | ✅ Operativo |
+| [ms-ticket-user](projects/ms-ticket-user) | Spring Boot + Kotlin + Keycloak | 8380 | ✅ Operativo |
+| [ms-ticket-management](projects/ms-ticket-management) | Spring Boot + Kotlin + Flyway | 8280 | ✅ Operativo |
+| [ms-ticket-payment](projects/ms-ticket-payment) | Spring Boot + Kotlin + MercadoPago | 8182 | ✅ Operativo |
+| [ms-ticket-cripto](projects/ms-ticket-cripto) | Spring Boot + Kotlin + Web3j | 8183 | ✅ Operativo |
+
+### Frontends
+
+| Proyecto | Stack | Puerto | Estado |
+|----------|-------|--------|--------|
+| [fr-ticket-admin](projects/fr-ticket-admin) | Next.js + Refine + shadcn/ui | 3001 | ✅ Operativo |
+| [fr-ticket](projects/fr-ticket) | *(por definir)* | 3000 | 🚧 Pendiente |
+
+## Stack Tecnologico
+
+- **Backend:** Kotlin 2.2.x, Spring Boot 4.0.x, Java 21
+- **Frontend:** Next.js 15, React 19, TypeScript, Tailwind CSS v4
+- **Base de Datos:** PostgreSQL + Flyway migrations
+- **Blockchain:** Polygon, Web3j, Solidity (ERC-721)
+- **Identidad:** Keycloak (OAuth2/OIDC)
+- **Pagos:** Mercado Pago SDK
+- **Storage:** AWS S3
+- **API:** OpenAPI Design First + SpringDoc Swagger
+
+## Estructura del Workspace
+
+```
+ticket-worskpace/
+├── docs/architecture/          # Documentacion enterprise
+│   ├── system-landscape.md
+│   ├── context-map.md
+│   ├── integration-map.md
+│   └── workspace-mapping.md
+└── projects/                   # Sub-repositorios (cada uno con su propio .git)
+    ├── gateway-ticket/
+    ├── ms-ticket-user/
+    ├── ms-ticket-management/
+    ├── ms-ticket-payment/
+    ├── ms-ticket-cripto/
+    ├── fr-ticket-admin/
+    └── fr-ticket/
+```
