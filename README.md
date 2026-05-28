@@ -10,18 +10,48 @@ El sistema sigue una arquitectura de microservicios con API Gateway, frontends s
 ┌─────────────┐     ┌─────────────────────────────────────────────────────┐
 │  Comprador  │────▶│                                                     │
 └─────────────┘     │              Ticket Blockchain Portal                │
-                    │         (Gateway + Microservicios + Frontends)       │
+                     │         (Gateway + Microservicios + Frontends)       │
 ┌─────────────┐     │                                                     │
 │Administrador│────▶│                                                     │
 └─────────────┘     └──────────────────────┬──────────────────────────────┘
                                            │
-                    ┌──────────────────────┼──────────────────────────────┐
-                    │                      │                              │
-              ┌─────▼─────┐        ┌──────▼──────┐        ┌──────────────▼──────────────┐
-              │  Keycloak  │        │Mercado Pago │        │     Polygon Network         │
-              │  (Auth)    │        │  (Pagos)    │        │     (Blockchain/NFTs)       │
-              └───────────┘        └─────────────┘        └─────────────────────────────┘
+                     ┌──────────────────────┼──────────────────────────────┐
+                     │                      │                              │
+               ┌─────▼─────┐        ┌──────▼──────┐        ┌──────────────▼──────────────┐
+               │  Keycloak  │        │Mercado Pago │        │     Polygon Network         │
+               │  (Auth)    │        │  (Pagos)    │        │     (Blockchain/NFTs)       │
+               └───────────┘        └─────────────┘        └─────────────────────────────┘
 ```
+
+## Inicio Rapido con Docker
+
+### 1. Configurar variables de entorno
+
+```bash
+cp .env.example .env
+# Editar .env con los valores necesarios
+```
+
+### 2. Levantar toda la infraestructura
+
+```bash
+docker compose up --build -d
+```
+
+### 3. Acceder a los servicios
+
+| Servicio | URL |
+|----------|-----|
+| Gateway | http://localhost:8180 |
+| Keycloak | http://localhost:8080 |
+| Admin Frontend | http://localhost:3001 |
+
+**Usuarios de prueba:**
+- admin / Admin123! (ADMINISTRADOR)
+- validador / Validador123! (VALIDADOR)
+- comprador / Comprador123! (COMPRADOR)
+
+Para mas detalles, ver [infra/docker/README.md](infra/docker/README.md).
 
 ## Documentacion de Arquitectura
 
