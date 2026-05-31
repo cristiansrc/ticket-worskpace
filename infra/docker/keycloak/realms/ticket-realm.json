@@ -48,12 +48,15 @@
   "requiredCredentials": ["password"],
   "users": [
     {
-      "username": "admin",
+      "username": "admin@ticketblockchain.com",
       "enabled": true,
       "emailVerified": true,
       "firstName": "Administrador",
       "lastName": "Sistema",
       "email": "admin@ticketblockchain.com",
+      "attributes": {
+        "local_user_id": ["00000000-0000-0000-0000-000000000001"]
+      },
       "credentials": [
         {
           "type": "password",
@@ -64,12 +67,15 @@
       "realmRoles": ["ADMINISTRADOR"]
     },
     {
-      "username": "validador",
+      "username": "validador@ticketblockchain.com",
       "enabled": true,
       "emailVerified": true,
       "firstName": "Validador",
       "lastName": "Puerta",
       "email": "validador@ticketblockchain.com",
+      "attributes": {
+        "local_user_id": ["00000000-0000-0000-0000-000000000002"]
+      },
       "credentials": [
         {
           "type": "password",
@@ -80,12 +86,15 @@
       "realmRoles": ["VALIDADOR"]
     },
     {
-      "username": "comprador",
+      "username": "comprador@ticketblockchain.com",
       "enabled": true,
       "emailVerified": true,
       "firstName": "Comprador",
       "lastName": "Prueba",
       "email": "comprador@ticketblockchain.com",
+      "attributes": {
+        "local_user_id": ["00000000-0000-0000-0000-000000000003"]
+      },
       "credentials": [
         {
           "type": "password",

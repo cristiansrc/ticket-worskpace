@@ -1,0 +1,47 @@
+{
+  "/home/cristiansrc/Documentos/Proyectos/ticket-worskpace/infra/docker/keycloak/realms/ticket-realm.json": {
+    "mtime": 1780174228.0139887,
+    "ast_hash": "5fe736e2ebe022b3c1db149aa5f2c2e1",
+    "semantic_hash": ""
+  },
+  "/home/cristiansrc/Documentos/Proyectos/ticket-worskpace/infra/docker/init-db/01-init-databases.sql": {
+    "mtime": 1779931733.60166,
+    "ast_hash": "c72ce41ff83e482cab9af7e4025ae0ac",
+    "semantic_hash": ""
+  },
+  "/home/cristiansrc/Documentos/Proyectos/ticket-worskpace/README.md": {
+    "mtime": 1780173218.9554894,
+    "ast_hash": "ae477e4c9648844355aa2162b350f36e",
+    "semantic_hash": ""
+  },
+  "/home/cristiansrc/Documentos/Proyectos/ticket-worskpace/docker-compose.yml": {
+    "mtime": 1780172381.1101289,
+    "ast_hash": "5a6f634f5b123f7b2e48643207755d11",
+    "semantic_hash": ""
+  },
+  "/home/cristiansrc/Documentos/Proyectos/ticket-worskpace/docs/architecture/context-map.md": {
+    "mtime": 1780247902.953945,
+    "ast_hash": "7c292d5115e5ffed8e3819046a8ea2bb",
+    "semantic_hash": ""
+  },
+  "/home/cristiansrc/Documentos/Proyectos/ticket-worskpace/docs/architecture/integration-map.md": {
+    "mtime": 1780247917.991032,
+    "ast_hash": "6abd3018f9c8d7cba6ff1a615bf597ac",
+    "semantic_hash": ""
+  },
+  "/home/cristiansrc/Documentos/Proyectos/ticket-worskpace/docs/architecture/system-landscape.md": {
+    "mtime": 1780247810.5624144,
+    "ast_hash": "71a90756f094de273c76638613155ea3",
+    "semantic_hash": ""
+  },
+  "/home/cristiansrc/Documentos/Proyectos/ticket-worskpace/docs/architecture/workspace-mapping.md": {
+    "mtime": 1780247881.6928225,
+    "ast_hash": "0c1fef8dd79081ba8d28abe34ff55128",
+    "semantic_hash": ""
+  },
+  "/home/cristiansrc/Documentos/Proyectos/ticket-worskpace/infra/docker/README.md": {
+    "mtime": 1779900884.9224756,
+    "ast_hash": "d8a1b91298cdd0bc6aac673e68062010",
+    "semantic_hash": ""
+  }
+}

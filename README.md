@@ -8,18 +8,18 @@ El sistema sigue una arquitectura de microservicios con API Gateway, frontends s
 
 ```
 ┌─────────────┐     ┌─────────────────────────────────────────────────────┐
-│  Comprador  │────▶│                                                     │
-└─────────────┘     │              Ticket Blockchain Portal                │
-                     │         (Gateway + Microservicios + Frontends)       │
+│  Comprador  │───▶│                                                     │
+└─────────────┘     │              Ticket Blockchain Portal               │
+                    │         (Gateway + Microservicios + Frontends)      │
 ┌─────────────┐     │                                                     │
-│Administrador│────▶│                                                     │
+│Administrador│───▶│                                                     │
 └─────────────┘     └──────────────────────┬──────────────────────────────┘
                                            │
-                     ┌──────────────────────┼──────────────────────────────┐
-                     │                      │                              │
+                     ┌─────────────────────┼──────────────────────────────┐
+                     │                     │                              │
                ┌─────▼─────┐        ┌──────▼──────┐        ┌──────────────▼──────────────┐
-               │  Keycloak  │        │Mercado Pago │        │     Polygon Network         │
-               │  (Auth)    │        │  (Pagos)    │        │     (Blockchain/NFTs)       │
+               │  Keycloak │        │Mercado Pago │        │     Polygon Network         │
+               │  (Auth)   │        │   (Pagos)   │        │     (Blockchain/NFTs)       │
                └───────────┘        └─────────────┘        └─────────────────────────────┘
 ```
 
@@ -44,6 +44,7 @@ docker compose up --build -d
 |----------|-----|
 | Gateway | http://localhost:8180 |
 | Keycloak | http://localhost:8080 |
+| Portal Publico (Compradores) | http://localhost:3000 |
 | Admin Frontend | http://localhost:3001 |
 
 **Usuarios de prueba:**
@@ -81,7 +82,7 @@ Toda la documentacion enterprise se encuentra en `docs/architecture/`:
 | Proyecto | Stack | Puerto | Estado |
 |----------|-------|--------|--------|
 | [fr-ticket-admin](projects/fr-ticket-admin) | Next.js + Refine + shadcn/ui | 3001 | ✅ Operativo |
-| [fr-ticket](projects/fr-ticket) | *(por definir)* | 3000 | 🚧 Pendiente |
+| [fr-ticket](projects/fr-ticket) | Next.js 15 + React 19 + Tailwind CSS v4 | 3000 | ✅ Operativo |
 
 ## Stack Tecnologico
 
