@@ -1,2 +1,33 @@
+# Sub-repositorios (cada uno tiene su propio .git)
 projects/*
 !projects/.gitkeep
+
+# Archivos de entorno (contienen secrets)
+.env
+
+# Docker
+.docker/
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+
+# Build artifacts
+build/
+target/
+*.jar
+*.class
+node_modules/
+.next/
+out/
+
+# Logs
+*.log
+logs/
+
+# OS
+.DS_Store
+Thumbs.db

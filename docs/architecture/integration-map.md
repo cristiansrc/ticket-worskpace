@@ -14,8 +14,8 @@ Este documento define todas las integraciones entre sistemas, protocolos, contra
 |--------------|--------|--------|--------|
 | `/v1/ms-ticket-user/**` | `http://localhost:8380` | 8380 | ✅ Configurado |
 | `/v1/ms-ticket-management/**` | `http://localhost:8280` | 8280 | ✅ Configurado |
-| `/v1/ms-ticket-payment/**` | `http://localhost:8182` | 8182 | ⚠️ **FALTA** |
-| `/v1/ms-ticket-cripto/**` | `http://localhost:8183` | 8183 | ⚠️ **FALTA** |
+| `/v1/ms-ticket-payment/**` | `http://localhost:8182` | 8182 | ✅ Configurado |
+| `/v1/ms-ticket-cripto/**` | `http://localhost:8183` | 8183 | ✅ Configurado |
 
 ### Seguridad del Gateway (`gateway-ticket/SecurityConfig.kt`)
 
@@ -468,49 +468,47 @@ Todos los servicios Spring Boot exponen:
 
 ### 1. Gateway → ms-ticket-payment
 
-**Estado:** FALTA configurar en `RouteConfig.kt`
-
-**Ruta necesaria:**
-```kotlin
-.route("ms-ticket-payment") { r ->
-    r.path("/v1/ms-ticket-payment/**")
-        .uri("http://localhost:8182")
-}
-```
+**Estado:** ✅ Configurado en `RouteConfig.kt`
 
 ### 2. Gateway → ms-ticket-cripto
 
-**Estado:** FALTA configurar en `RouteConfig.kt`
-
-**Ruta necesaria:**
-```kotlin
-.route("ms-ticket-cripto") { r ->
-    r.path("/v1/ms-ticket-cripto/**")
-        .uri("http://localhost:8183")
-}
-```
+**Estado:** ✅ Configurado en `RouteConfig.kt`
 
 ### 3. Gateway Security → ms-ticket-payment y ms-ticket-cripto
 
-**Estado:** FALTA agregar rutas publicas de Swagger en `SecurityConfig.kt`
-
-**Rutas necesarias:**
-```kotlin
-.pathMatchers(
-    "/v1/ms-ticket-payment/api-docs/**",
-    "/v1/ms-ticket-payment/swagger-ui/**",
-    "/v1/ms-ticket-payment/swagger-ui.html",
-    "/v1/ms-ticket-cripto/api-docs/**",
-    "/v1/ms-ticket-cripto/swagger-ui/**",
-    "/v1/ms-ticket-cripto/swagger-ui.html"
-).permitAll()
-```
+**Estado:** ✅ Rutas publicas de Swagger configuradas en `SecurityConfig.kt`
 
 ### 4. fr-ticket → Gateway
 
-**Estado:** PENDIENTE (fr-ticket no existe aun)
+**Estado:** ✅ IMPLEMENTADO
 
-**Integracion necesaria:**
-- fr-ticket consumira APIs via Gateway en `http://localhost:8180`
+**Integracion:**
+- fr-ticket consume APIs via Gateway en `http://localhost:8180`
+- API client centralizado con Axios (`services/api-client.ts`)
 - Rutas publicas: `/v1/ms-ticket-management/events/**`
-- Rutas autenticadas: `/v1/ms-ticket-user/auth/**`, `/v1/ms-ticket-management/purchase/**`, etc.
+- Rutas autenticadas: `/v1/ms-ticket-user/auth/**`, `/v1/ms-ticket-management/purchase/**`, `/v1/ms-ticket-management/users/*/tickets/**`
+- Token JWT almacenado en localStorage y propagado via header `Authorization`
+- Servicios implementados: `auth.service.ts`, `events.service.ts`, `purchase.service.ts`, `tickets.service.ts`, `profile.service.ts`
+
+**Variables de Entorno:**
+| Variable | Default | Descripcion |
+|----------|---------|-------------|
+| `NEXT_PUBLIC_API_URL` | `http://localhost:8180` | URL del API Gateway |
+| `NEXT_PUBLIC_MP_PUBLIC_KEY` | *(requerido)* | Public key de Mercado Pago |
+
+---
+
+### 5. fr-ticket-admin → Gateway
+
+**Estado:** ✅ IMPLEMENTADO
+
+**Integracion:**
+- fr-ticket-admin consume APIs via Gateway en `http://localhost:8180`
+- API client via Refine data provider
+- Rutas autenticadas: todas requieren rol `ADMINISTRADOR`
+- Funcionalidades: CRUD eventos, gestion de usuarios, validacion QR
+
+**Variables de Entorno:**
+| Variable | Default | Descripcion |
+|----------|---------|-------------|
+| `NEXT_PUBLIC_API_URL` | `http://localhost:8180` | URL del API Gateway |

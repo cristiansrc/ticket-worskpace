@@ -1,0 +1,4121 @@
+{
+  "directed": false,
+  "multigraph": false,
+  "graph": {},
+  "nodes": [
+    {
+      "label": "ticket-realm.json",
+      "file_type": "code",
+      "source_file": "infra/docker/keycloak/realms/ticket-realm.json",
+      "source_location": "L1",
+      "id": "infra_docker_keycloak_realms_ticket_realm_json",
+      "community": 0,
+      "norm_label": "ticket-realm.json"
+    },
+    {
+      "label": "id",
+      "file_type": "code",
+      "source_file": "infra/docker/keycloak/realms/ticket-realm.json",
+      "source_location": "L2",
+      "id": "realms_ticket_realm_id",
+      "community": 0,
+      "norm_label": "id"
+    },
+    {
+      "label": "realm",
+      "file_type": "code",
+      "source_file": "infra/docker/keycloak/realms/ticket-realm.json",
+      "source_location": "L3",
+      "id": "realms_ticket_realm_realm",
+      "community": 0,
+      "norm_label": "realm"
+    },
+    {
+      "label": "displayName",
+      "file_type": "code",
+      "source_file": "infra/docker/keycloak/realms/ticket-realm.json",
+      "source_location": "L4",
+      "id": "realms_ticket_realm_displayname",
+      "community": 0,
+      "norm_label": "displayname"
+    },
+    {
+      "label": "displayNameHtml",
+      "file_type": "code",
+      "source_file": "infra/docker/keycloak/realms/ticket-realm.json",
+      "source_location": "L5",
+      "id": "realms_ticket_realm_displaynamehtml",
+      "community": 0,
+      "norm_label": "displaynamehtml"
+    },
+    {
+      "label": "enabled",
+      "file_type": "code",
+      "source_file": "infra/docker/keycloak/realms/ticket-realm.json",
+      "source_location": "L6",
+      "id": "realms_ticket_realm_enabled",
+      "community": 0,
+      "norm_label": "enabled"
+    },
+    {
+      "label": "sslRequired",
+      "file_type": "code",
+      "source_file": "infra/docker/keycloak/realms/ticket-realm.json",
+      "source_location": "L7",
+      "id": "realms_ticket_realm_sslrequired",
+      "community": 0,
+      "norm_label": "sslrequired"
+    },
+    {
+      "label": "registrationAllowed",
+      "file_type": "code",
+      "source_file": "infra/docker/keycloak/realms/ticket-realm.json",
+      "source_location": "L8",
+      "id": "realms_ticket_realm_registrationallowed",
+      "community": 0,
+      "norm_label": "registrationallowed"
+    },
+    {
+      "label": "registrationEmailAsUsername",
+      "file_type": "code",
+      "source_file": "infra/docker/keycloak/realms/ticket-realm.json",
+      "source_location": "L9",
+      "id": "realms_ticket_realm_registrationemailasusername",
+      "community": 0,
+      "norm_label": "registrationemailasusername"
+    },
+    {
+      "label": "rememberMe",
+      "file_type": "code",
+      "source_file": "infra/docker/keycloak/realms/ticket-realm.json",
+      "source_location": "L10",
+      "id": "realms_ticket_realm_rememberme",
+      "community": 0,
+      "norm_label": "rememberme"
+    },
+    {
+      "label": "verifyEmail",
+      "file_type": "code",
+      "source_file": "infra/docker/keycloak/realms/ticket-realm.json",
+      "source_location": "L11",
+      "id": "realms_ticket_realm_verifyemail",
+      "community": 0,
+      "norm_label": "verifyemail"
+    },
+    {
+      "label": "loginWithEmailAllowed",
+      "file_type": "code",
+      "source_file": "infra/docker/keycloak/realms/ticket-realm.json",
+      "source_location": "L12",
+      "id": "realms_ticket_realm_loginwithemailallowed",
+      "community": 0,
+      "norm_label": "loginwithemailallowed"
+    },
+    {
+      "label": "duplicateEmailsAllowed",
+      "file_type": "code",
+      "source_file": "infra/docker/keycloak/realms/ticket-realm.json",
+      "source_location": "L13",
+      "id": "realms_ticket_realm_duplicateemailsallowed",
+      "community": 0,
+      "norm_label": "duplicateemailsallowed"
+    },
+    {
+      "label": "resetPasswordAllowed",
+      "file_type": "code",
+      "source_file": "infra/docker/keycloak/realms/ticket-realm.json",
+      "source_location": "L14",
+      "id": "realms_ticket_realm_resetpasswordallowed",
+      "community": 0,
+      "norm_label": "resetpasswordallowed"
+    },
+    {
+      "label": "editUsernameAllowed",
+      "file_type": "code",
+      "source_file": "infra/docker/keycloak/realms/ticket-realm.json",
+      "source_location": "L15",
+      "id": "realms_ticket_realm_editusernameallowed",
+      "community": 0,
+      "norm_label": "editusernameallowed"
+    },
+    {
+      "label": "bruteForceProtected",
+      "file_type": "code",
+      "source_file": "infra/docker/keycloak/realms/ticket-realm.json",
+      "source_location": "L16",
+      "id": "realms_ticket_realm_bruteforceprotected",
+      "community": 0,
+      "norm_label": "bruteforceprotected"
+    },
+    {
+      "label": "permanentLockout",
+      "file_type": "code",
+      "source_file": "infra/docker/keycloak/realms/ticket-realm.json",
+      "source_location": "L17",
+      "id": "realms_ticket_realm_permanentlockout",
+      "community": 0,
+      "norm_label": "permanentlockout"
+    },
+    {
+      "label": "maxFailureWaitSeconds",
+      "file_type": "code",
+      "source_file": "infra/docker/keycloak/realms/ticket-realm.json",
+      "source_location": "L18",
+      "id": "realms_ticket_realm_maxfailurewaitseconds",
+      "community": 0,
+      "norm_label": "maxfailurewaitseconds"
+    },
+    {
+      "label": "minimumQuickLoginWaitSeconds",
+      "file_type": "code",
+      "source_file": "infra/docker/keycloak/realms/ticket-realm.json",
+      "source_location": "L19",
+      "id": "realms_ticket_realm_minimumquickloginwaitseconds",
+      "community": 0,
+      "norm_label": "minimumquickloginwaitseconds"
+    },
+    {
+      "label": "waitIncrementSeconds",
+      "file_type": "code",
+      "source_file": "infra/docker/keycloak/realms/ticket-realm.json",
+      "source_location": "L20",
+      "id": "realms_ticket_realm_waitincrementseconds",
+      "community": 0,
+      "norm_label": "waitincrementseconds"
+    },
+    {
+      "label": "quickLoginCheckMilliSeconds",
+      "file_type": "code",
+      "source_file": "infra/docker/keycloak/realms/ticket-realm.json",
+      "source_location": "L21",
+      "id": "realms_ticket_realm_quicklogincheckmilliseconds",
+      "community": 0,
+      "norm_label": "quicklogincheckmilliseconds"
+    },
+    {
+      "label": "maxDeltaTimeSeconds",
+      "file_type": "code",
+      "source_file": "infra/docker/keycloak/realms/ticket-realm.json",
+      "source_location": "L22",
+      "id": "realms_ticket_realm_maxdeltatimeseconds",
+      "community": 0,
+      "norm_label": "maxdeltatimeseconds"
+    },
+    {
+      "label": "failureFactor",
+      "file_type": "code",
+      "source_file": "infra/docker/keycloak/realms/ticket-realm.json",
+      "source_location": "L23",
+      "id": "realms_ticket_realm_failurefactor",
+      "community": 0,
+      "norm_label": "failurefactor"
+    },
+    {
+      "label": "accessTokenLifespan",
+      "file_type": "code",
+      "source_file": "infra/docker/keycloak/realms/ticket-realm.json",
+      "source_location": "L24",
+      "id": "realms_ticket_realm_accesstokenlifespan",
+      "community": 0,
+      "norm_label": "accesstokenlifespan"
+    },
+    {
+      "label": "accessTokenLifespanForImplicitFlow",
+      "file_type": "code",
+      "source_file": "infra/docker/keycloak/realms/ticket-realm.json",
+      "source_location": "L25",
+      "id": "realms_ticket_realm_accesstokenlifespanforimplicitflow",
+      "community": 0,
+      "norm_label": "accesstokenlifespanforimplicitflow"
+    },
+    {
+      "label": "ssoSessionIdleTimeout",
+      "file_type": "code",
+      "source_file": "infra/docker/keycloak/realms/ticket-realm.json",
+      "source_location": "L26",
+      "id": "realms_ticket_realm_ssosessionidletimeout",
+      "community": 0,
+      "norm_label": "ssosessionidletimeout"
+    },
+    {
+      "label": "ssoSessionMaxLifespan",
+      "file_type": "code",
+      "source_file": "infra/docker/keycloak/realms/ticket-realm.json",
+      "source_location": "L27",
+      "id": "realms_ticket_realm_ssosessionmaxlifespan",
+      "community": 0,
+      "norm_label": "ssosessionmaxlifespan"
+    },
+    {
+      "label": "ssoSessionIdleTimeoutRememberMe",
+      "file_type": "code",
+      "source_file": "infra/docker/keycloak/realms/ticket-realm.json",
+      "source_location": "L28",
+      "id": "realms_ticket_realm_ssosessionidletimeoutrememberme",
+      "community": 0,
+      "norm_label": "ssosessionidletimeoutrememberme"
+    },
+    {
+      "label": "ssoSessionMaxLifespanRememberMe",
+      "file_type": "code",
+      "source_file": "infra/docker/keycloak/realms/ticket-realm.json",
+      "source_location": "L29",
+      "id": "realms_ticket_realm_ssosessionmaxlifespanrememberme",
+      "community": 0,
+      "norm_label": "ssosessionmaxlifespanrememberme"
+    },
+    {
+      "label": "offlineSessionIdleTimeout",
+      "file_type": "code",
+      "source_file": "infra/docker/keycloak/realms/ticket-realm.json",
+      "source_location": "L30",
+      "id": "realms_ticket_realm_offlinesessionidletimeout",
+      "community": 0,
+      "norm_label": "offlinesessionidletimeout"
+    },
+    {
+      "label": "offlineSessionMaxLifespanEnabled",
+      "file_type": "code",
+      "source_file": "infra/docker/keycloak/realms/ticket-realm.json",
+      "source_location": "L31",
+      "id": "realms_ticket_realm_offlinesessionmaxlifespanenabled",
+      "community": 0,
+      "norm_label": "offlinesessionmaxlifespanenabled"
+    },
+    {
+      "label": "offlineSessionMaxLifespan",
+      "file_type": "code",
+      "source_file": "infra/docker/keycloak/realms/ticket-realm.json",
+      "source_location": "L32",
+      "id": "realms_ticket_realm_offlinesessionmaxlifespan",
+      "community": 0,
+      "norm_label": "offlinesessionmaxlifespan"
+    },
+    {
+      "label": "clientSessionIdleTimeout",
+      "file_type": "code",
+      "source_file": "infra/docker/keycloak/realms/ticket-realm.json",
+      "source_location": "L33",
+      "id": "realms_ticket_realm_clientsessionidletimeout",
+      "community": 0,
+      "norm_label": "clientsessionidletimeout"
+    },
+    {
+      "label": "clientSessionMaxLifespan",
+      "file_type": "code",
+      "source_file": "infra/docker/keycloak/realms/ticket-realm.json",
+      "source_location": "L34",
+      "id": "realms_ticket_realm_clientsessionmaxlifespan",
+      "community": 0,
+      "norm_label": "clientsessionmaxlifespan"
+    },
+    {
+      "label": "clientOfflineSessionIdleTimeout",
+      "file_type": "code",
+      "source_file": "infra/docker/keycloak/realms/ticket-realm.json",
+      "source_location": "L35",
+      "id": "realms_ticket_realm_clientofflinesessionidletimeout",
+      "community": 0,
+      "norm_label": "clientofflinesessionidletimeout"
+    },
+    {
+      "label": "clientOfflineSessionMaxLifespan",
+      "file_type": "code",
+      "source_file": "infra/docker/keycloak/realms/ticket-realm.json",
+      "source_location": "L36",
+      "id": "realms_ticket_realm_clientofflinesessionmaxlifespan",
+      "community": 0,
+      "norm_label": "clientofflinesessionmaxlifespan"
+    },
+    {
+      "label": "accessCodeLifespan",
+      "file_type": "code",
+      "source_file": "infra/docker/keycloak/realms/ticket-realm.json",
+      "source_location": "L37",
+      "id": "realms_ticket_realm_accesscodelifespan",
+      "community": 0,
+      "norm_label": "accesscodelifespan"
+    },
+    {
+      "label": "accessCodeLifespanUserAction",
+      "file_type": "code",
+      "source_file": "infra/docker/keycloak/realms/ticket-realm.json",
+      "source_location": "L38",
+      "id": "realms_ticket_realm_accesscodelifespanuseraction",
+      "community": 0,
+      "norm_label": "accesscodelifespanuseraction"
+    },
+    {
+      "label": "accessCodeLifespanLogin",
+      "file_type": "code",
+      "source_file": "infra/docker/keycloak/realms/ticket-realm.json",
+      "source_location": "L39",
+      "id": "realms_ticket_realm_accesscodelifespanlogin",
+      "community": 0,
+      "norm_label": "accesscodelifespanlogin"
+    },
+    {
+      "label": "actionTokenGeneratedByAdminLifespan",
+      "file_type": "code",
+      "source_file": "infra/docker/keycloak/realms/ticket-realm.json",
+      "source_location": "L40",
+      "id": "realms_ticket_realm_actiontokengeneratedbyadminlifespan",
+      "community": 0,
+      "norm_label": "actiontokengeneratedbyadminlifespan"
+    },
+    {
+      "label": "actionTokenGeneratedByUserLifespan",
+      "file_type": "code",
+      "source_file": "infra/docker/keycloak/realms/ticket-realm.json",
+      "source_location": "L41",
+      "id": "realms_ticket_realm_actiontokengeneratedbyuserlifespan",
+      "community": 0,
+      "norm_label": "actiontokengeneratedbyuserlifespan"
+    },
+    {
+      "label": "oauth2DeviceCodeLifespan",
+      "file_type": "code",
+      "source_file": "infra/docker/keycloak/realms/ticket-realm.json",
+      "source_location": "L42",
+      "id": "realms_ticket_realm_oauth2devicecodelifespan",
+      "community": 0,
+      "norm_label": "oauth2devicecodelifespan"
+    },
+    {
+      "label": "oauth2DevicePollingInterval",
+      "file_type": "code",
+      "source_file": "infra/docker/keycloak/realms/ticket-realm.json",
+      "source_location": "L43",
+      "id": "realms_ticket_realm_oauth2devicepollinginterval",
+      "community": 0,
+      "norm_label": "oauth2devicepollinginterval"
+    },
+    {
+      "label": "defaultRole",
+      "file_type": "code",
+      "source_file": "infra/docker/keycloak/realms/ticket-realm.json",
+      "source_location": "L44",
+      "id": "realms_ticket_realm_defaultrole",
+      "community": 12,
+      "norm_label": "defaultrole"
+    },
+    {
+      "label": "name",
+      "file_type": "code",
+      "source_file": "infra/docker/keycloak/realms/ticket-realm.json",
+      "source_location": "L45",
+      "id": "realms_ticket_realm_defaultrole_name",
+      "community": 12,
+      "norm_label": "name"
+    },
+    {
+      "label": "description",
+      "file_type": "code",
+      "source_file": "infra/docker/keycloak/realms/ticket-realm.json",
+      "source_location": "L46",
+      "id": "realms_ticket_realm_defaultrole_description",
+      "community": 12,
+      "norm_label": "description"
+    },
+    {
+      "label": "requiredCredentials",
+      "file_type": "code",
+      "source_file": "infra/docker/keycloak/realms/ticket-realm.json",
+      "source_location": "L48",
+      "id": "realms_ticket_realm_requiredcredentials",
+      "community": 0,
+      "norm_label": "requiredcredentials"
+    },
+    {
+      "label": "users",
+      "file_type": "code",
+      "source_file": "infra/docker/keycloak/realms/ticket-realm.json",
+      "source_location": "L49",
+      "id": "realms_ticket_realm_users",
+      "community": 0,
+      "norm_label": "users"
+    },
+    {
+      "label": "roles",
+      "file_type": "code",
+      "source_file": "infra/docker/keycloak/realms/ticket-realm.json",
+      "source_location": "L108",
+      "id": "realms_ticket_realm_roles",
+      "community": 0,
+      "norm_label": "roles"
+    },
+    {
+      "label": "realm",
+      "file_type": "code",
+      "source_file": "infra/docker/keycloak/realms/ticket-realm.json",
+      "source_location": "L109",
+      "id": "realms_ticket_realm_roles_realm",
+      "community": 0,
+      "norm_label": "realm"
+    },
+    {
+      "label": "clients",
+      "file_type": "code",
+      "source_file": "infra/docker/keycloak/realms/ticket-realm.json",
+      "source_location": "L124",
+      "id": "realms_ticket_realm_clients",
+      "community": 0,
+      "norm_label": "clients"
+    },
+    {
+      "label": "README.md",
+      "file_type": "document",
+      "source_file": "README.md",
+      "source_location": "L1",
+      "id": "readme_md",
+      "community": 7,
+      "norm_label": "readme.md"
+    },
+    {
+      "label": "Ticket Blockchain Portal - Workspace",
+      "file_type": "document",
+      "source_file": "README.md",
+      "source_location": "L1",
+      "id": "ticket_worskpace_readme_ticket_blockchain_portal_workspace",
+      "community": 7,
+      "norm_label": "ticket blockchain portal - workspace"
+    },
+    {
+      "label": "Arquitectura",
+      "file_type": "document",
+      "source_file": "README.md",
+      "source_location": "L5",
+      "id": "ticket_worskpace_readme_arquitectura",
+      "community": 7,
+      "norm_label": "arquitectura"
+    },
+    {
+      "label": "Inicio Rapido con Docker",
+      "file_type": "document",
+      "source_file": "README.md",
+      "source_location": "L26",
+      "id": "ticket_worskpace_readme_inicio_rapido_con_docker",
+      "community": 7,
+      "norm_label": "inicio rapido con docker"
+    },
+    {
+      "label": "1. Configurar variables de entorno",
+      "file_type": "document",
+      "source_file": "README.md",
+      "source_location": "L28",
+      "id": "ticket_worskpace_readme_1_configurar_variables_de_entorno",
+      "community": 7,
+      "norm_label": "1. configurar variables de entorno"
+    },
+    {
+      "label": "2. Levantar toda la infraestructura",
+      "file_type": "document",
+      "source_file": "README.md",
+      "source_location": "L35",
+      "id": "ticket_worskpace_readme_2_levantar_toda_la_infraestructura",
+      "community": 7,
+      "norm_label": "2. levantar toda la infraestructura"
+    },
+    {
+      "label": "3. Acceder a los servicios",
+      "file_type": "document",
+      "source_file": "README.md",
+      "source_location": "L41",
+      "id": "ticket_worskpace_readme_3_acceder_a_los_servicios",
+      "community": 7,
+      "norm_label": "3. acceder a los servicios"
+    },
+    {
+      "label": "Documentacion de Arquitectura",
+      "file_type": "document",
+      "source_file": "README.md",
+      "source_location": "L57",
+      "id": "ticket_worskpace_readme_documentacion_de_arquitectura",
+      "community": 7,
+      "norm_label": "documentacion de arquitectura"
+    },
+    {
+      "label": "Proyectos",
+      "file_type": "document",
+      "source_file": "README.md",
+      "source_location": "L68",
+      "id": "ticket_worskpace_readme_proyectos",
+      "community": 7,
+      "norm_label": "proyectos"
+    },
+    {
+      "label": "Backend Services",
+      "file_type": "document",
+      "source_file": "README.md",
+      "source_location": "L70",
+      "id": "ticket_worskpace_readme_backend_services",
+      "community": 7,
+      "norm_label": "backend services"
+    },
+    {
+      "label": "Frontends",
+      "file_type": "document",
+      "source_file": "README.md",
+      "source_location": "L80",
+      "id": "ticket_worskpace_readme_frontends",
+      "community": 7,
+      "norm_label": "frontends"
+    },
+    {
+      "label": "Stack Tecnologico",
+      "file_type": "document",
+      "source_file": "README.md",
+      "source_location": "L87",
+      "id": "ticket_worskpace_readme_stack_tecnologico",
+      "community": 7,
+      "norm_label": "stack tecnologico"
+    },
+    {
+      "label": "Estructura del Workspace",
+      "file_type": "document",
+      "source_file": "README.md",
+      "source_location": "L98",
+      "id": "ticket_worskpace_readme_estructura_del_workspace",
+      "community": 7,
+      "norm_label": "estructura del workspace"
+    },
+    {
+      "label": "context-map.md",
+      "file_type": "document",
+      "source_file": "docs/architecture/context-map.md",
+      "source_location": "L1",
+      "id": "docs_architecture_context_map_md",
+      "community": 3,
+      "norm_label": "context-map.md"
+    },
+    {
+      "label": "Context Map - Ticket Blockchain Portal",
+      "file_type": "document",
+      "source_file": "docs/architecture/context-map.md",
+      "source_location": "L1",
+      "id": "architecture_context_map_context_map_ticket_blockchain_portal",
+      "community": 3,
+      "norm_label": "context map - ticket blockchain portal"
+    },
+    {
+      "label": "Bounded Contexts",
+      "file_type": "document",
+      "source_file": "docs/architecture/context-map.md",
+      "source_location": "L3",
+      "id": "architecture_context_map_bounded_contexts",
+      "community": 3,
+      "norm_label": "bounded contexts"
+    },
+    {
+      "label": "1. Identity & Access Context",
+      "file_type": "document",
+      "source_file": "docs/architecture/context-map.md",
+      "source_location": "L5",
+      "id": "architecture_context_map_1_identity_access_context",
+      "community": 3,
+      "norm_label": "1. identity & access context"
+    },
+    {
+      "label": "2. Event & Catalog Context",
+      "file_type": "document",
+      "source_file": "docs/architecture/context-map.md",
+      "source_location": "L34",
+      "id": "architecture_context_map_2_event_catalog_context",
+      "community": 3,
+      "norm_label": "2. event & catalog context"
+    },
+    {
+      "label": "3. Purchase & Order Context",
+      "file_type": "document",
+      "source_file": "docs/architecture/context-map.md",
+      "source_location": "L64",
+      "id": "architecture_context_map_3_purchase_order_context",
+      "community": 3,
+      "norm_label": "3. purchase & order context"
+    },
+    {
+      "label": "4. Payment Context",
+      "file_type": "document",
+      "source_file": "docs/architecture/context-map.md",
+      "source_location": "L95",
+      "id": "architecture_context_map_4_payment_context",
+      "community": 3,
+      "norm_label": "4. payment context"
+    },
+    {
+      "label": "5. Blockchain Context",
+      "file_type": "document",
+      "source_file": "docs/architecture/context-map.md",
+      "source_location": "L122",
+      "id": "architecture_context_map_5_blockchain_context",
+      "community": 3,
+      "norm_label": "5. blockchain context"
+    },
+    {
+      "label": "6. Admin Portal Context",
+      "file_type": "document",
+      "source_file": "docs/architecture/context-map.md",
+      "source_location": "L158",
+      "id": "architecture_context_map_6_admin_portal_context",
+      "community": 3,
+      "norm_label": "6. admin portal context"
+    },
+    {
+      "label": "7. Public Portal Context",
+      "file_type": "document",
+      "source_file": "docs/architecture/context-map.md",
+      "source_location": "L186",
+      "id": "architecture_context_map_7_public_portal_context",
+      "community": 3,
+      "norm_label": "7. public portal context"
+    },
+    {
+      "label": "Context Map (Relaciones DDD)",
+      "file_type": "document",
+      "source_file": "docs/architecture/context-map.md",
+      "source_location": "L220",
+      "id": "architecture_context_map_context_map_relaciones_ddd",
+      "community": 3,
+      "norm_label": "context map (relaciones ddd)"
+    },
+    {
+      "label": "Detalle de Relaciones",
+      "file_type": "document",
+      "source_file": "docs/architecture/context-map.md",
+      "source_location": "L270",
+      "id": "architecture_context_map_detalle_de_relaciones",
+      "community": 8,
+      "norm_label": "detalle de relaciones"
+    },
+    {
+      "label": "1. Gateway \u2192 Identity & Access (Conformist)",
+      "file_type": "document",
+      "source_file": "docs/architecture/context-map.md",
+      "source_location": "L272",
+      "id": "architecture_context_map_1_gateway_identity_access_conformist",
+      "community": 8,
+      "norm_label": "1. gateway \u2192 identity & access (conformist)"
+    },
+    {
+      "label": "2. Gateway \u2192 Todos los Microservicios (Open Host Service)",
+      "file_type": "document",
+      "source_file": "docs/architecture/context-map.md",
+      "source_location": "L282",
+      "id": "architecture_context_map_2_gateway_todos_los_microservicios_open_host_service",
+      "community": 8,
+      "norm_label": "2. gateway \u2192 todos los microservicios (open host service)"
+    },
+    {
+      "label": "3. Purchase & Order \u2192 Payment (Customer-Supplier)",
+      "file_type": "document",
+      "source_file": "docs/architecture/context-map.md",
+      "source_location": "L292",
+      "id": "architecture_context_map_3_purchase_order_payment_customer_supplier",
+      "community": 8,
+      "norm_label": "3. purchase & order \u2192 payment (customer-supplier)"
+    },
+    {
+      "label": "4. Purchase & Order \u2192 Blockchain (Customer-Supplier)",
+      "file_type": "document",
+      "source_file": "docs/architecture/context-map.md",
+      "source_location": "L305",
+      "id": "architecture_context_map_4_purchase_order_blockchain_customer_supplier",
+      "community": 8,
+      "norm_label": "4. purchase & order \u2192 blockchain (customer-supplier)"
+    },
+    {
+      "label": "5. Event & Catalog \u2192 Blockchain (Customer-Supplier)",
+      "file_type": "document",
+      "source_file": "docs/architecture/context-map.md",
+      "source_location": "L318",
+      "id": "architecture_context_map_5_event_catalog_blockchain_customer_supplier",
+      "community": 8,
+      "norm_label": "5. event & catalog \u2192 blockchain (customer-supplier)"
+    },
+    {
+      "label": "6. Frontends \u2192 Gateway (Conformist)",
+      "file_type": "document",
+      "source_file": "docs/architecture/context-map.md",
+      "source_location": "L329",
+      "id": "architecture_context_map_6_frontends_gateway_conformist",
+      "community": 8,
+      "norm_label": "6. frontends \u2192 gateway (conformist)"
+    },
+    {
+      "label": "Shared Kernel",
+      "file_type": "document",
+      "source_file": "docs/architecture/context-map.md",
+      "source_location": "L342",
+      "id": "architecture_context_map_shared_kernel",
+      "community": 3,
+      "norm_label": "shared kernel"
+    },
+    {
+      "label": "JWT Claims (Shared entre todos los contextos)",
+      "file_type": "document",
+      "source_file": "docs/architecture/context-map.md",
+      "source_location": "L344",
+      "id": "architecture_context_map_jwt_claims_shared_entre_todos_los_contextos",
+      "community": 3,
+      "norm_label": "jwt claims (shared entre todos los contextos)"
+    },
+    {
+      "label": "OpenAPI como Published Language",
+      "file_type": "document",
+      "source_file": "docs/architecture/context-map.md",
+      "source_location": "L355",
+      "id": "architecture_context_map_openapi_como_published_language",
+      "community": 3,
+      "norm_label": "openapi como published language"
+    },
+    {
+      "label": "Anti-Corruption Layers",
+      "file_type": "document",
+      "source_file": "docs/architecture/context-map.md",
+      "source_location": "L365",
+      "id": "architecture_context_map_anti_corruption_layers",
+      "community": 3,
+      "norm_label": "anti-corruption layers"
+    },
+    {
+      "label": "1. PaymentServiceAdapter (en ms-ticket-management)",
+      "file_type": "document",
+      "source_file": "docs/architecture/context-map.md",
+      "source_location": "L367",
+      "id": "architecture_context_map_1_paymentserviceadapter_en_ms_ticket_management",
+      "community": 3,
+      "norm_label": "1. paymentserviceadapter (en ms-ticket-management)"
+    },
+    {
+      "label": "2. CriptoServiceAdapter (en ms-ticket-management)",
+      "file_type": "document",
+      "source_file": "docs/architecture/context-map.md",
+      "source_location": "L373",
+      "id": "architecture_context_map_2_criptoserviceadapter_en_ms_ticket_management",
+      "community": 3,
+      "norm_label": "2. criptoserviceadapter (en ms-ticket-management)"
+    },
+    {
+      "label": "3. KeycloakAuthAdapter (en ms-ticket-user)",
+      "file_type": "document",
+      "source_file": "docs/architecture/context-map.md",
+      "source_location": "L379",
+      "id": "architecture_context_map_3_keycloakauthadapter_en_ms_ticket_user",
+      "community": 3,
+      "norm_label": "3. keycloakauthadapter (en ms-ticket-user)"
+    },
+    {
+      "label": "Data Ownership Matrix",
+      "file_type": "document",
+      "source_file": "docs/architecture/context-map.md",
+      "source_location": "L387",
+      "id": "architecture_context_map_data_ownership_matrix",
+      "community": 3,
+      "norm_label": "data ownership matrix"
+    },
+    {
+      "label": "Flujo de Consistencia Cross-Service",
+      "file_type": "document",
+      "source_file": "docs/architecture/context-map.md",
+      "source_location": "L404",
+      "id": "architecture_context_map_flujo_de_consistencia_cross_service",
+      "community": 3,
+      "norm_label": "flujo de consistencia cross-service"
+    },
+    {
+      "label": "Flujo de Compra (Saga implicita)",
+      "file_type": "document",
+      "source_file": "docs/architecture/context-map.md",
+      "source_location": "L406",
+      "id": "architecture_context_map_flujo_de_compra_saga_implicita",
+      "community": 3,
+      "norm_label": "flujo de compra (saga implicita)"
+    },
+    {
+      "label": "integration-map.md",
+      "file_type": "document",
+      "source_file": "docs/architecture/integration-map.md",
+      "source_location": "L1",
+      "id": "docs_architecture_integration_map_md",
+      "community": 1,
+      "norm_label": "integration-map.md"
+    },
+    {
+      "label": "Integration Map - Ticket Blockchain Portal",
+      "file_type": "document",
+      "source_file": "docs/architecture/integration-map.md",
+      "source_location": "L1",
+      "id": "architecture_integration_map_integration_map_ticket_blockchain_portal",
+      "community": 1,
+      "norm_label": "integration map - ticket blockchain portal"
+    },
+    {
+      "label": "Overview",
+      "file_type": "document",
+      "source_file": "docs/architecture/integration-map.md",
+      "source_location": "L3",
+      "id": "architecture_integration_map_overview",
+      "community": 1,
+      "norm_label": "overview"
+    },
+    {
+      "label": "Gateway Routing",
+      "file_type": "document",
+      "source_file": "docs/architecture/integration-map.md",
+      "source_location": "L9",
+      "id": "architecture_integration_map_gateway_routing",
+      "community": 1,
+      "norm_label": "gateway routing"
+    },
+    {
+      "label": "Configuracion Actual (`gateway-ticket/RouteConfig.kt`)",
+      "file_type": "document",
+      "source_file": "docs/architecture/integration-map.md",
+      "source_location": "L11",
+      "id": "architecture_integration_map_configuracion_actual_gateway_ticket_routeconfig_kt",
+      "community": 1,
+      "norm_label": "configuracion actual (`gateway-ticket/routeconfig.kt`)"
+    },
+    {
+      "label": "Seguridad del Gateway (`gateway-ticket/SecurityConfig.kt`)",
+      "file_type": "document",
+      "source_file": "docs/architecture/integration-map.md",
+      "source_location": "L20",
+      "id": "architecture_integration_map_seguridad_del_gateway_gateway_ticket_securityconfig_kt",
+      "community": 1,
+      "norm_label": "seguridad del gateway (`gateway-ticket/securityconfig.kt`)"
+    },
+    {
+      "label": "API Contracts",
+      "file_type": "document",
+      "source_file": "docs/architecture/integration-map.md",
+      "source_location": "L37",
+      "id": "architecture_integration_map_api_contracts",
+      "community": 6,
+      "norm_label": "api contracts"
+    },
+    {
+      "label": "1. ms-ticket-user (Puerto: 8380)",
+      "file_type": "document",
+      "source_file": "docs/architecture/integration-map.md",
+      "source_location": "L39",
+      "id": "architecture_integration_map_1_ms_ticket_user_puerto_8380",
+      "community": 6,
+      "norm_label": "1. ms-ticket-user (puerto: 8380)"
+    },
+    {
+      "label": "Endpoints",
+      "file_type": "document",
+      "source_file": "docs/architecture/integration-map.md",
+      "source_location": "L43",
+      "id": "architecture_integration_map_endpoints",
+      "community": 6,
+      "norm_label": "endpoints"
+    },
+    {
+      "label": "Error Contract",
+      "file_type": "document",
+      "source_file": "docs/architecture/integration-map.md",
+      "source_location": "L53",
+      "id": "architecture_integration_map_error_contract",
+      "community": 6,
+      "norm_label": "error contract"
+    },
+    {
+      "label": "2. ms-ticket-management (Puerto: 8280)",
+      "file_type": "document",
+      "source_file": "docs/architecture/integration-map.md",
+      "source_location": "L65",
+      "id": "architecture_integration_map_2_ms_ticket_management_puerto_8280",
+      "community": 6,
+      "norm_label": "2. ms-ticket-management (puerto: 8280)"
+    },
+    {
+      "label": "Endpoints Publicos (Catalogo)",
+      "file_type": "document",
+      "source_file": "docs/architecture/integration-map.md",
+      "source_location": "L69",
+      "id": "architecture_integration_map_endpoints_publicos_catalogo",
+      "community": 6,
+      "norm_label": "endpoints publicos (catalogo)"
+    },
+    {
+      "label": "Endpoints de Compra",
+      "file_type": "document",
+      "source_file": "docs/architecture/integration-map.md",
+      "source_location": "L76",
+      "id": "architecture_integration_map_endpoints_de_compra",
+      "community": 6,
+      "norm_label": "endpoints de compra"
+    },
+    {
+      "label": "Endpoints de Administracion",
+      "file_type": "document",
+      "source_file": "docs/architecture/integration-map.md",
+      "source_location": "L84",
+      "id": "architecture_integration_map_endpoints_de_administracion",
+      "community": 6,
+      "norm_label": "endpoints de administracion"
+    },
+    {
+      "label": "Error Contract",
+      "file_type": "document",
+      "source_file": "docs/architecture/integration-map.md",
+      "source_location": "L91",
+      "id": "architecture_integration_map_error_contract_91",
+      "community": 6,
+      "norm_label": "error contract"
+    },
+    {
+      "label": "3. ms-ticket-payment (Puerto: 8182)",
+      "file_type": "document",
+      "source_file": "docs/architecture/integration-map.md",
+      "source_location": "L105",
+      "id": "architecture_integration_map_3_ms_ticket_payment_puerto_8182",
+      "community": 6,
+      "norm_label": "3. ms-ticket-payment (puerto: 8182)"
+    },
+    {
+      "label": "Endpoints",
+      "file_type": "document",
+      "source_file": "docs/architecture/integration-map.md",
+      "source_location": "L109",
+      "id": "architecture_integration_map_endpoints_109",
+      "community": 6,
+      "norm_label": "endpoints"
+    },
+    {
+      "label": "Error Contract",
+      "file_type": "document",
+      "source_file": "docs/architecture/integration-map.md",
+      "source_location": "L117",
+      "id": "architecture_integration_map_error_contract_117",
+      "community": 6,
+      "norm_label": "error contract"
+    },
+    {
+      "label": "4. ms-ticket-cripto (Puerto: 8183)",
+      "file_type": "document",
+      "source_file": "docs/architecture/integration-map.md",
+      "source_location": "L129",
+      "id": "architecture_integration_map_4_ms_ticket_cripto_puerto_8183",
+      "community": 6,
+      "norm_label": "4. ms-ticket-cripto (puerto: 8183)"
+    },
+    {
+      "label": "Endpoints de Wallets",
+      "file_type": "document",
+      "source_file": "docs/architecture/integration-map.md",
+      "source_location": "L133",
+      "id": "architecture_integration_map_endpoints_de_wallets",
+      "community": 6,
+      "norm_label": "endpoints de wallets"
+    },
+    {
+      "label": "Endpoints de Contratos",
+      "file_type": "document",
+      "source_file": "docs/architecture/integration-map.md",
+      "source_location": "L140",
+      "id": "architecture_integration_map_endpoints_de_contratos",
+      "community": 6,
+      "norm_label": "endpoints de contratos"
+    },
+    {
+      "label": "Endpoints de Minteo",
+      "file_type": "document",
+      "source_file": "docs/architecture/integration-map.md",
+      "source_location": "L147",
+      "id": "architecture_integration_map_endpoints_de_minteo",
+      "community": 6,
+      "norm_label": "endpoints de minteo"
+    },
+    {
+      "label": "Error Contract",
+      "file_type": "document",
+      "source_file": "docs/architecture/integration-map.md",
+      "source_location": "L154",
+      "id": "architecture_integration_map_error_contract_154",
+      "community": 6,
+      "norm_label": "error contract"
+    },
+    {
+      "label": "Integraciones Service-to-Service",
+      "file_type": "document",
+      "source_file": "docs/architecture/integration-map.md",
+      "source_location": "L165",
+      "id": "architecture_integration_map_integraciones_service_to_service",
+      "community": 1,
+      "norm_label": "integraciones service-to-service"
+    },
+    {
+      "label": "1. ms-ticket-management \u2192 ms-ticket-payment",
+      "file_type": "document",
+      "source_file": "docs/architecture/integration-map.md",
+      "source_location": "L167",
+      "id": "architecture_integration_map_1_ms_ticket_management_ms_ticket_payment",
+      "community": 1,
+      "norm_label": "1. ms-ticket-management \u2192 ms-ticket-payment"
+    },
+    {
+      "label": "2. ms-ticket-management \u2192 ms-ticket-cripto",
+      "file_type": "document",
+      "source_file": "docs/architecture/integration-map.md",
+      "source_location": "L202",
+      "id": "architecture_integration_map_2_ms_ticket_management_ms_ticket_cripto",
+      "community": 1,
+      "norm_label": "2. ms-ticket-management \u2192 ms-ticket-cripto"
+    },
+    {
+      "label": "3. ms-ticket-management \u2192 AWS S3",
+      "file_type": "document",
+      "source_file": "docs/architecture/integration-map.md",
+      "source_location": "L231",
+      "id": "architecture_integration_map_3_ms_ticket_management_aws_s3",
+      "community": 1,
+      "norm_label": "3. ms-ticket-management \u2192 aws s3"
+    },
+    {
+      "label": "4. ms-ticket-user \u2192 Keycloak",
+      "file_type": "document",
+      "source_file": "docs/architecture/integration-map.md",
+      "source_location": "L244",
+      "id": "architecture_integration_map_4_ms_ticket_user_keycloak",
+      "community": 1,
+      "norm_label": "4. ms-ticket-user \u2192 keycloak"
+    },
+    {
+      "label": "5. ms-ticket-payment \u2192 Mercado Pago",
+      "file_type": "document",
+      "source_file": "docs/architecture/integration-map.md",
+      "source_location": "L256",
+      "id": "architecture_integration_map_5_ms_ticket_payment_mercado_pago",
+      "community": 1,
+      "norm_label": "5. ms-ticket-payment \u2192 mercado pago"
+    },
+    {
+      "label": "6. ms-ticket-cripto \u2192 Polygon Network",
+      "file_type": "document",
+      "source_file": "docs/architecture/integration-map.md",
+      "source_location": "L267",
+      "id": "architecture_integration_map_6_ms_ticket_cripto_polygon_network",
+      "community": 1,
+      "norm_label": "6. ms-ticket-cripto \u2192 polygon network"
+    },
+    {
+      "label": "Politicas de Comunicacion",
+      "file_type": "document",
+      "source_file": "docs/architecture/integration-map.md",
+      "source_location": "L280",
+      "id": "architecture_integration_map_politicas_de_comunicacion",
+      "community": 1,
+      "norm_label": "politicas de comunicacion"
+    },
+    {
+      "label": "Timeouts por Tipo de Integracion",
+      "file_type": "document",
+      "source_file": "docs/architecture/integration-map.md",
+      "source_location": "L282",
+      "id": "architecture_integration_map_timeouts_por_tipo_de_integracion",
+      "community": 1,
+      "norm_label": "timeouts por tipo de integracion"
+    },
+    {
+      "label": "Retry Policy",
+      "file_type": "document",
+      "source_file": "docs/architecture/integration-map.md",
+      "source_location": "L292",
+      "id": "architecture_integration_map_retry_policy",
+      "community": 1,
+      "norm_label": "retry policy"
+    },
+    {
+      "label": "Circuit Breaker",
+      "file_type": "document",
+      "source_file": "docs/architecture/integration-map.md",
+      "source_location": "L302",
+      "id": "architecture_integration_map_circuit_breaker",
+      "community": 1,
+      "norm_label": "circuit breaker"
+    },
+    {
+      "label": "CORS Configuration",
+      "file_type": "document",
+      "source_file": "docs/architecture/integration-map.md",
+      "source_location": "L314",
+      "id": "architecture_integration_map_cors_configuration",
+      "community": 1,
+      "norm_label": "cors configuration"
+    },
+    {
+      "label": "Gateway (`gateway-ticket`)",
+      "file_type": "document",
+      "source_file": "docs/architecture/integration-map.md",
+      "source_location": "L316",
+      "id": "architecture_integration_map_gateway_gateway_ticket",
+      "community": 1,
+      "norm_label": "gateway (`gateway-ticket`)"
+    },
+    {
+      "label": "ms-ticket-management",
+      "file_type": "document",
+      "source_file": "docs/architecture/integration-map.md",
+      "source_location": "L327",
+      "id": "architecture_integration_map_ms_ticket_management",
+      "community": 1,
+      "norm_label": "ms-ticket-management"
+    },
+    {
+      "label": "Variables de Entorno por Servicio",
+      "file_type": "document",
+      "source_file": "docs/architecture/integration-map.md",
+      "source_location": "L335",
+      "id": "architecture_integration_map_variables_de_entorno_por_servicio",
+      "community": 1,
+      "norm_label": "variables de entorno por servicio"
+    },
+    {
+      "label": "gateway-ticket",
+      "file_type": "document",
+      "source_file": "docs/architecture/integration-map.md",
+      "source_location": "L337",
+      "id": "architecture_integration_map_gateway_ticket",
+      "community": 1,
+      "norm_label": "gateway-ticket"
+    },
+    {
+      "label": "ms-ticket-user",
+      "file_type": "document",
+      "source_file": "docs/architecture/integration-map.md",
+      "source_location": "L346",
+      "id": "architecture_integration_map_ms_ticket_user",
+      "community": 1,
+      "norm_label": "ms-ticket-user"
+    },
+    {
+      "label": "ms-ticket-management",
+      "file_type": "document",
+      "source_file": "docs/architecture/integration-map.md",
+      "source_location": "L361",
+      "id": "architecture_integration_map_ms_ticket_management_361",
+      "community": 1,
+      "norm_label": "ms-ticket-management"
+    },
+    {
+      "label": "ms-ticket-payment",
+      "file_type": "document",
+      "source_file": "docs/architecture/integration-map.md",
+      "source_location": "L379",
+      "id": "architecture_integration_map_ms_ticket_payment",
+      "community": 1,
+      "norm_label": "ms-ticket-payment"
+    },
+    {
+      "label": "ms-ticket-cripto",
+      "file_type": "document",
+      "source_file": "docs/architecture/integration-map.md",
+      "source_location": "L391",
+      "id": "architecture_integration_map_ms_ticket_cripto",
+      "community": 1,
+      "norm_label": "ms-ticket-cripto"
+    },
+    {
+      "label": "Migraciones de Base de Datos (Flyway)",
+      "file_type": "document",
+      "source_file": "docs/architecture/integration-map.md",
+      "source_location": "L408",
+      "id": "architecture_integration_map_migraciones_de_base_de_datos_flyway",
+      "community": 1,
+      "norm_label": "migraciones de base de datos (flyway)"
+    },
+    {
+      "label": "ms-ticket-user",
+      "file_type": "document",
+      "source_file": "docs/architecture/integration-map.md",
+      "source_location": "L410",
+      "id": "architecture_integration_map_ms_ticket_user_410",
+      "community": 1,
+      "norm_label": "ms-ticket-user"
+    },
+    {
+      "label": "ms-ticket-management",
+      "file_type": "document",
+      "source_file": "docs/architecture/integration-map.md",
+      "source_location": "L416",
+      "id": "architecture_integration_map_ms_ticket_management_416",
+      "community": 1,
+      "norm_label": "ms-ticket-management"
+    },
+    {
+      "label": "ms-ticket-payment",
+      "file_type": "document",
+      "source_file": "docs/architecture/integration-map.md",
+      "source_location": "L427",
+      "id": "architecture_integration_map_ms_ticket_payment_427",
+      "community": 1,
+      "norm_label": "ms-ticket-payment"
+    },
+    {
+      "label": "ms-ticket-cripto",
+      "file_type": "document",
+      "source_file": "docs/architecture/integration-map.md",
+      "source_location": "L433",
+      "id": "architecture_integration_map_ms_ticket_cripto_433",
+      "community": 1,
+      "norm_label": "ms-ticket-cripto"
+    },
+    {
+      "label": "Observabilidad",
+      "file_type": "document",
+      "source_file": "docs/architecture/integration-map.md",
+      "source_location": "L443",
+      "id": "architecture_integration_map_observabilidad",
+      "community": 11,
+      "norm_label": "observabilidad"
+    },
+    {
+      "label": "Health Checks",
+      "file_type": "document",
+      "source_file": "docs/architecture/integration-map.md",
+      "source_location": "L445",
+      "id": "architecture_integration_map_health_checks",
+      "community": 11,
+      "norm_label": "health checks"
+    },
+    {
+      "label": "Logging",
+      "file_type": "document",
+      "source_file": "docs/architecture/integration-map.md",
+      "source_location": "L450",
+      "id": "architecture_integration_map_logging",
+      "community": 11,
+      "norm_label": "logging"
+    },
+    {
+      "label": "Metrics",
+      "file_type": "document",
+      "source_file": "docs/architecture/integration-map.md",
+      "source_location": "L456",
+      "id": "architecture_integration_map_metrics",
+      "community": 11,
+      "norm_label": "metrics"
+    },
+    {
+      "label": "Pending Integrations",
+      "file_type": "document",
+      "source_file": "docs/architecture/integration-map.md",
+      "source_location": "L467",
+      "id": "architecture_integration_map_pending_integrations",
+      "community": 9,
+      "norm_label": "pending integrations"
+    },
+    {
+      "label": "1. Gateway \u2192 ms-ticket-payment",
+      "file_type": "document",
+      "source_file": "docs/architecture/integration-map.md",
+      "source_location": "L469",
+      "id": "architecture_integration_map_1_gateway_ms_ticket_payment",
+      "community": 9,
+      "norm_label": "1. gateway \u2192 ms-ticket-payment"
+    },
+    {
+      "label": "2. Gateway \u2192 ms-ticket-cripto",
+      "file_type": "document",
+      "source_file": "docs/architecture/integration-map.md",
+      "source_location": "L473",
+      "id": "architecture_integration_map_2_gateway_ms_ticket_cripto",
+      "community": 9,
+      "norm_label": "2. gateway \u2192 ms-ticket-cripto"
+    },
+    {
+      "label": "3. Gateway Security \u2192 ms-ticket-payment y ms-ticket-cripto",
+      "file_type": "document",
+      "source_file": "docs/architecture/integration-map.md",
+      "source_location": "L477",
+      "id": "architecture_integration_map_3_gateway_security_ms_ticket_payment_y_ms_ticket_cripto",
+      "community": 9,
+      "norm_label": "3. gateway security \u2192 ms-ticket-payment y ms-ticket-cripto"
+    },
+    {
+      "label": "4. fr-ticket \u2192 Gateway",
+      "file_type": "document",
+      "source_file": "docs/architecture/integration-map.md",
+      "source_location": "L481",
+      "id": "architecture_integration_map_4_fr_ticket_gateway",
+      "community": 9,
+      "norm_label": "4. fr-ticket \u2192 gateway"
+    },
+    {
+      "label": "5. fr-ticket-admin \u2192 Gateway",
+      "file_type": "document",
+      "source_file": "docs/architecture/integration-map.md",
+      "source_location": "L501",
+      "id": "architecture_integration_map_5_fr_ticket_admin_gateway",
+      "community": 9,
+      "norm_label": "5. fr-ticket-admin \u2192 gateway"
+    },
+    {
+      "label": "system-landscape.md",
+      "file_type": "document",
+      "source_file": "docs/architecture/system-landscape.md",
+      "source_location": "L1",
+      "id": "docs_architecture_system_landscape_md",
+      "community": 5,
+      "norm_label": "system-landscape.md"
+    },
+    {
+      "label": "System Landscape - Ticket Blockchain Portal",
+      "file_type": "document",
+      "source_file": "docs/architecture/system-landscape.md",
+      "source_location": "L1",
+      "id": "architecture_system_landscape_system_landscape_ticket_blockchain_portal",
+      "community": 5,
+      "norm_label": "system landscape - ticket blockchain portal"
+    },
+    {
+      "label": "Overview",
+      "file_type": "document",
+      "source_file": "docs/architecture/system-landscape.md",
+      "source_location": "L3",
+      "id": "architecture_system_landscape_overview",
+      "community": 5,
+      "norm_label": "overview"
+    },
+    {
+      "label": "Modelo C4 - Nivel 1: System Context",
+      "file_type": "document",
+      "source_file": "docs/architecture/system-landscape.md",
+      "source_location": "L9",
+      "id": "architecture_system_landscape_modelo_c4_nivel_1_system_context",
+      "community": 5,
+      "norm_label": "modelo c4 - nivel 1: system context"
+    },
+    {
+      "label": "Usuarios",
+      "file_type": "document",
+      "source_file": "docs/architecture/system-landscape.md",
+      "source_location": "L11",
+      "id": "architecture_system_landscape_usuarios",
+      "community": 5,
+      "norm_label": "usuarios"
+    },
+    {
+      "label": "Sistemas Externos",
+      "file_type": "document",
+      "source_file": "docs/architecture/system-landscape.md",
+      "source_location": "L19",
+      "id": "architecture_system_landscape_sistemas_externos",
+      "community": 5,
+      "norm_label": "sistemas externos"
+    },
+    {
+      "label": "Diagrama de Contexto",
+      "file_type": "document",
+      "source_file": "docs/architecture/system-landscape.md",
+      "source_location": "L28",
+      "id": "architecture_system_landscape_diagrama_de_contexto",
+      "community": 5,
+      "norm_label": "diagrama de contexto"
+    },
+    {
+      "label": "Modelo C4 - Nivel 2: Containers",
+      "file_type": "document",
+      "source_file": "docs/architecture/system-landscape.md",
+      "source_location": "L58",
+      "id": "architecture_system_landscape_modelo_c4_nivel_2_containers",
+      "community": 5,
+      "norm_label": "modelo c4 - nivel 2: containers"
+    },
+    {
+      "label": "Contenedores del Sistema",
+      "file_type": "document",
+      "source_file": "docs/architecture/system-landscape.md",
+      "source_location": "L60",
+      "id": "architecture_system_landscape_contenedores_del_sistema",
+      "community": 5,
+      "norm_label": "contenedores del sistema"
+    },
+    {
+      "label": "Detalle de Contenedores",
+      "file_type": "document",
+      "source_file": "docs/architecture/system-landscape.md",
+      "source_location": "L104",
+      "id": "architecture_system_landscape_detalle_de_contenedores",
+      "community": 5,
+      "norm_label": "detalle de contenedores"
+    },
+    {
+      "label": "Frontends",
+      "file_type": "document",
+      "source_file": "docs/architecture/system-landscape.md",
+      "source_location": "L106",
+      "id": "architecture_system_landscape_frontends",
+      "community": 5,
+      "norm_label": "frontends"
+    },
+    {
+      "label": "Backend Services",
+      "file_type": "document",
+      "source_file": "docs/architecture/system-landscape.md",
+      "source_location": "L113",
+      "id": "architecture_system_landscape_backend_services",
+      "community": 5,
+      "norm_label": "backend services"
+    },
+    {
+      "label": "Bases de Datos",
+      "file_type": "document",
+      "source_file": "docs/architecture/system-landscape.md",
+      "source_location": "L123",
+      "id": "architecture_system_landscape_bases_de_datos",
+      "community": 5,
+      "norm_label": "bases de datos"
+    },
+    {
+      "label": "Servicios Externos",
+      "file_type": "document",
+      "source_file": "docs/architecture/system-landscape.md",
+      "source_location": "L132",
+      "id": "architecture_system_landscape_servicios_externos",
+      "community": 5,
+      "norm_label": "servicios externos"
+    },
+    {
+      "label": "Ubiquitous Language",
+      "file_type": "document",
+      "source_file": "docs/architecture/system-landscape.md",
+      "source_location": "L143",
+      "id": "architecture_system_landscape_ubiquitous_language",
+      "community": 5,
+      "norm_label": "ubiquitous language"
+    },
+    {
+      "label": "Decisiones Arquitectonicas Clave",
+      "file_type": "document",
+      "source_file": "docs/architecture/system-landscape.md",
+      "source_location": "L158",
+      "id": "architecture_system_landscape_decisiones_arquitectonicas_clave",
+      "community": 5,
+      "norm_label": "decisiones arquitectonicas clave"
+    },
+    {
+      "label": "Flujo Principal de Compra",
+      "file_type": "document",
+      "source_file": "docs/architecture/system-landscape.md",
+      "source_location": "L173",
+      "id": "architecture_system_landscape_flujo_principal_de_compra",
+      "community": 5,
+      "norm_label": "flujo principal de compra"
+    },
+    {
+      "label": "Estado del Workspace",
+      "file_type": "document",
+      "source_file": "docs/architecture/system-landscape.md",
+      "source_location": "L196",
+      "id": "architecture_system_landscape_estado_del_workspace",
+      "community": 5,
+      "norm_label": "estado del workspace"
+    },
+    {
+      "label": "Backend Services",
+      "file_type": "document",
+      "source_file": "docs/architecture/system-landscape.md",
+      "source_location": "L198",
+      "id": "architecture_system_landscape_backend_services_198",
+      "community": 5,
+      "norm_label": "backend services"
+    },
+    {
+      "label": "Frontends",
+      "file_type": "document",
+      "source_file": "docs/architecture/system-landscape.md",
+      "source_location": "L208",
+      "id": "architecture_system_landscape_frontends_208",
+      "community": 5,
+      "norm_label": "frontends"
+    },
+    {
+      "label": "workspace-mapping.md",
+      "file_type": "document",
+      "source_file": "docs/architecture/workspace-mapping.md",
+      "source_location": "L1",
+      "id": "docs_architecture_workspace_mapping_md",
+      "community": 4,
+      "norm_label": "workspace-mapping.md"
+    },
+    {
+      "label": "Workspace Mapping - Ticket Blockchain Portal",
+      "file_type": "document",
+      "source_file": "docs/architecture/workspace-mapping.md",
+      "source_location": "L1",
+      "id": "architecture_workspace_mapping_workspace_mapping_ticket_blockchain_portal",
+      "community": 4,
+      "norm_label": "workspace mapping - ticket blockchain portal"
+    },
+    {
+      "label": "Overview",
+      "file_type": "document",
+      "source_file": "docs/architecture/workspace-mapping.md",
+      "source_location": "L3",
+      "id": "architecture_workspace_mapping_overview",
+      "community": 4,
+      "norm_label": "overview"
+    },
+    {
+      "label": "Mapeo de Proyectos",
+      "file_type": "document",
+      "source_file": "docs/architecture/workspace-mapping.md",
+      "source_location": "L33",
+      "id": "architecture_workspace_mapping_mapeo_de_proyectos",
+      "community": 4,
+      "norm_label": "mapeo de proyectos"
+    },
+    {
+      "label": "Backend Services",
+      "file_type": "document",
+      "source_file": "docs/architecture/workspace-mapping.md",
+      "source_location": "L35",
+      "id": "architecture_workspace_mapping_backend_services",
+      "community": 4,
+      "norm_label": "backend services"
+    },
+    {
+      "label": "Frontends",
+      "file_type": "document",
+      "source_file": "docs/architecture/workspace-mapping.md",
+      "source_location": "L45",
+      "id": "architecture_workspace_mapping_frontends",
+      "community": 4,
+      "norm_label": "frontends"
+    },
+    {
+      "label": "Detalle por Proyecto",
+      "file_type": "document",
+      "source_file": "docs/architecture/workspace-mapping.md",
+      "source_location": "L54",
+      "id": "architecture_workspace_mapping_detalle_por_proyecto",
+      "community": 4,
+      "norm_label": "detalle por proyecto"
+    },
+    {
+      "label": "gateway-ticket",
+      "file_type": "document",
+      "source_file": "docs/architecture/workspace-mapping.md",
+      "source_location": "L56",
+      "id": "architecture_workspace_mapping_gateway_ticket",
+      "community": 4,
+      "norm_label": "gateway-ticket"
+    },
+    {
+      "label": "ms-ticket-user",
+      "file_type": "document",
+      "source_file": "docs/architecture/workspace-mapping.md",
+      "source_location": "L84",
+      "id": "architecture_workspace_mapping_ms_ticket_user",
+      "community": 4,
+      "norm_label": "ms-ticket-user"
+    },
+    {
+      "label": "ms-ticket-management",
+      "file_type": "document",
+      "source_file": "docs/architecture/workspace-mapping.md",
+      "source_location": "L111",
+      "id": "architecture_workspace_mapping_ms_ticket_management",
+      "community": 4,
+      "norm_label": "ms-ticket-management"
+    },
+    {
+      "label": "ms-ticket-payment",
+      "file_type": "document",
+      "source_file": "docs/architecture/workspace-mapping.md",
+      "source_location": "L143",
+      "id": "architecture_workspace_mapping_ms_ticket_payment",
+      "community": 4,
+      "norm_label": "ms-ticket-payment"
+    },
+    {
+      "label": "ms-ticket-cripto",
+      "file_type": "document",
+      "source_file": "docs/architecture/workspace-mapping.md",
+      "source_location": "L170",
+      "id": "architecture_workspace_mapping_ms_ticket_cripto",
+      "community": 4,
+      "norm_label": "ms-ticket-cripto"
+    },
+    {
+      "label": "fr-ticket-admin",
+      "file_type": "document",
+      "source_file": "docs/architecture/workspace-mapping.md",
+      "source_location": "L202",
+      "id": "architecture_workspace_mapping_fr_ticket_admin",
+      "community": 4,
+      "norm_label": "fr-ticket-admin"
+    },
+    {
+      "label": "fr-ticket",
+      "file_type": "document",
+      "source_file": "docs/architecture/workspace-mapping.md",
+      "source_location": "L254",
+      "id": "architecture_workspace_mapping_fr_ticket",
+      "community": 4,
+      "norm_label": "fr-ticket"
+    },
+    {
+      "label": ".gitignore del Workspace",
+      "file_type": "document",
+      "source_file": "docs/architecture/workspace-mapping.md",
+      "source_location": "L344",
+      "id": "architecture_workspace_mapping_gitignore_del_workspace",
+      "community": 4,
+      "norm_label": ".gitignore del workspace"
+    },
+    {
+      "label": "Convenciones de Nomenclatura",
+      "file_type": "document",
+      "source_file": "docs/architecture/workspace-mapping.md",
+      "source_location": "L357",
+      "id": "architecture_workspace_mapping_convenciones_de_nomenclatura",
+      "community": 4,
+      "norm_label": "convenciones de nomenclatura"
+    },
+    {
+      "label": "Remote Repositories",
+      "file_type": "document",
+      "source_file": "docs/architecture/workspace-mapping.md",
+      "source_location": "L369",
+      "id": "architecture_workspace_mapping_remote_repositories",
+      "community": 4,
+      "norm_label": "remote repositories"
+    },
+    {
+      "label": "Infraestructura Compartida",
+      "file_type": "document",
+      "source_file": "docs/architecture/workspace-mapping.md",
+      "source_location": "L383",
+      "id": "architecture_workspace_mapping_infraestructura_compartida",
+      "community": 4,
+      "norm_label": "infraestructura compartida"
+    },
+    {
+      "label": "Docker / Docker Compose",
+      "file_type": "document",
+      "source_file": "docs/architecture/workspace-mapping.md",
+      "source_location": "L385",
+      "id": "architecture_workspace_mapping_docker_docker_compose",
+      "community": 4,
+      "norm_label": "docker / docker compose"
+    },
+    {
+      "label": "Variables de Entorno Compartidas",
+      "file_type": "document",
+      "source_file": "docs/architecture/workspace-mapping.md",
+      "source_location": "L395",
+      "id": "architecture_workspace_mapping_variables_de_entorno_compartidas",
+      "community": 4,
+      "norm_label": "variables de entorno compartidas"
+    },
+    {
+      "label": "CI/CD",
+      "file_type": "document",
+      "source_file": "docs/architecture/workspace-mapping.md",
+      "source_location": "L409",
+      "id": "architecture_workspace_mapping_ci_cd",
+      "community": 4,
+      "norm_label": "ci/cd"
+    },
+    {
+      "label": "README.md",
+      "file_type": "document",
+      "source_file": "infra/docker/README.md",
+      "source_location": "L1",
+      "id": "infra_docker_readme_md",
+      "community": 2,
+      "norm_label": "readme.md"
+    },
+    {
+      "label": "Infraestructura Docker - Ticket Blockchain Portal",
+      "file_type": "document",
+      "source_file": "infra/docker/README.md",
+      "source_location": "L1",
+      "id": "docker_readme_infraestructura_docker_ticket_blockchain_portal",
+      "community": 2,
+      "norm_label": "infraestructura docker - ticket blockchain portal"
+    },
+    {
+      "label": "Estructura",
+      "file_type": "document",
+      "source_file": "infra/docker/README.md",
+      "source_location": "L5",
+      "id": "docker_readme_estructura",
+      "community": 2,
+      "norm_label": "estructura"
+    },
+    {
+      "label": "Requisitos",
+      "file_type": "document",
+      "source_file": "infra/docker/README.md",
+      "source_location": "L18",
+      "id": "docker_readme_requisitos",
+      "community": 2,
+      "norm_label": "requisitos"
+    },
+    {
+      "label": "Servicios",
+      "file_type": "document",
+      "source_file": "infra/docker/README.md",
+      "source_location": "L25",
+      "id": "docker_readme_servicios",
+      "community": 2,
+      "norm_label": "servicios"
+    },
+    {
+      "label": "Bases de Datos",
+      "file_type": "document",
+      "source_file": "infra/docker/README.md",
+      "source_location": "L38",
+      "id": "docker_readme_bases_de_datos",
+      "community": 2,
+      "norm_label": "bases de datos"
+    },
+    {
+      "label": "Inicio Rapido",
+      "file_type": "document",
+      "source_file": "infra/docker/README.md",
+      "source_location": "L46",
+      "id": "docker_readme_inicio_rapido",
+      "community": 2,
+      "norm_label": "inicio rapido"
+    },
+    {
+      "label": "1. Configurar variables de entorno",
+      "file_type": "document",
+      "source_file": "infra/docker/README.md",
+      "source_location": "L48",
+      "id": "docker_readme_1_configurar_variables_de_entorno",
+      "community": 2,
+      "norm_label": "1. configurar variables de entorno"
+    },
+    {
+      "label": "2. Construir y levantar todos los servicios",
+      "file_type": "document",
+      "source_file": "infra/docker/README.md",
+      "source_location": "L58",
+      "id": "docker_readme_2_construir_y_levantar_todos_los_servicios",
+      "community": 2,
+      "norm_label": "2. construir y levantar todos los servicios"
+    },
+    {
+      "label": "3. Verificar servicios",
+      "file_type": "document",
+      "source_file": "infra/docker/README.md",
+      "source_location": "L68",
+      "id": "docker_readme_3_verificar_servicios",
+      "community": 2,
+      "norm_label": "3. verificar servicios"
+    },
+    {
+      "label": "4. Acceder a los servicios",
+      "file_type": "document",
+      "source_file": "infra/docker/README.md",
+      "source_location": "L78",
+      "id": "docker_readme_4_acceder_a_los_servicios",
+      "community": 2,
+      "norm_label": "4. acceder a los servicios"
+    },
+    {
+      "label": "Usuarios de Prueba (Keycloak)",
+      "file_type": "document",
+      "source_file": "infra/docker/README.md",
+      "source_location": "L90",
+      "id": "docker_readme_usuarios_de_prueba_keycloak",
+      "community": 2,
+      "norm_label": "usuarios de prueba (keycloak)"
+    },
+    {
+      "label": "Comandos Utiles",
+      "file_type": "document",
+      "source_file": "infra/docker/README.md",
+      "source_location": "L100",
+      "id": "docker_readme_comandos_utiles",
+      "community": 2,
+      "norm_label": "comandos utiles"
+    },
+    {
+      "label": "Detener servicios",
+      "file_type": "document",
+      "source_file": "infra/docker/README.md",
+      "source_location": "L102",
+      "id": "docker_readme_detener_servicios",
+      "community": 2,
+      "norm_label": "detener servicios"
+    },
+    {
+      "label": "Reconstruir un servicio especifico",
+      "file_type": "document",
+      "source_file": "infra/docker/README.md",
+      "source_location": "L112",
+      "id": "docker_readme_reconstruir_un_servicio_especifico",
+      "community": 2,
+      "norm_label": "reconstruir un servicio especifico"
+    },
+    {
+      "label": "Ver logs",
+      "file_type": "document",
+      "source_file": "infra/docker/README.md",
+      "source_location": "L122",
+      "id": "docker_readme_ver_logs",
+      "community": 2,
+      "norm_label": "ver logs"
+    },
+    {
+      "label": "Ejecutar comandos dentro de contenedores",
+      "file_type": "document",
+      "source_file": "infra/docker/README.md",
+      "source_location": "L135",
+      "id": "docker_readme_ejecutar_comandos_dentro_de_contenedores",
+      "community": 2,
+      "norm_label": "ejecutar comandos dentro de contenedores"
+    },
+    {
+      "label": "Limpiar todo",
+      "file_type": "document",
+      "source_file": "infra/docker/README.md",
+      "source_location": "L148",
+      "id": "docker_readme_limpiar_todo",
+      "community": 2,
+      "norm_label": "limpiar todo"
+    },
+    {
+      "label": "Keycloak - Configuracion",
+      "file_type": "document",
+      "source_file": "infra/docker/README.md",
+      "source_location": "L161",
+      "id": "docker_readme_keycloak_configuracion",
+      "community": 2,
+      "norm_label": "keycloak - configuracion"
+    },
+    {
+      "label": "Realm Ticket",
+      "file_type": "document",
+      "source_file": "infra/docker/README.md",
+      "source_location": "L163",
+      "id": "docker_readme_realm_ticket",
+      "community": 2,
+      "norm_label": "realm ticket"
+    },
+    {
+      "label": "Actualizar configuracion de Keycloak",
+      "file_type": "document",
+      "source_file": "infra/docker/README.md",
+      "source_location": "L183",
+      "id": "docker_readme_actualizar_configuracion_de_keycloak",
+      "community": 2,
+      "norm_label": "actualizar configuracion de keycloak"
+    },
+    {
+      "label": "Troubleshooting",
+      "file_type": "document",
+      "source_file": "infra/docker/README.md",
+      "source_location": "L199",
+      "id": "docker_readme_troubleshooting",
+      "community": 10,
+      "norm_label": "troubleshooting"
+    },
+    {
+      "label": "Los servicios no se conectan entre si",
+      "file_type": "document",
+      "source_file": "infra/docker/README.md",
+      "source_location": "L201",
+      "id": "docker_readme_los_servicios_no_se_conectan_entre_si",
+      "community": 10,
+      "norm_label": "los servicios no se conectan entre si"
+    },
+    {
+      "label": "Keycloak no importa el realm",
+      "file_type": "document",
+      "source_file": "infra/docker/README.md",
+      "source_location": "L209",
+      "id": "docker_readme_keycloak_no_importa_el_realm",
+      "community": 10,
+      "norm_label": "keycloak no importa el realm"
+    },
+    {
+      "label": "Error de conexion a PostgreSQL",
+      "file_type": "document",
+      "source_file": "infra/docker/README.md",
+      "source_location": "L217",
+      "id": "docker_readme_error_de_conexion_a_postgresql",
+      "community": 10,
+      "norm_label": "error de conexion a postgresql"
+    },
+    {
+      "label": "Los microservicios no se conectan a Keycloak",
+      "file_type": "document",
+      "source_file": "infra/docker/README.md",
+      "source_location": "L225",
+      "id": "docker_readme_los_microservicios_no_se_conectan_a_keycloak",
+      "community": 10,
+      "norm_label": "los microservicios no se conectan a keycloak"
+    },
+    {
+      "label": "Puerto en uso",
+      "file_type": "document",
+      "source_file": "infra/docker/README.md",
+      "source_location": "L233",
+      "id": "docker_readme_puerto_en_uso",
+      "community": 10,
+      "norm_label": "puerto en uso"
+    },
+    {
+      "label": "Desarrollo sin Docker",
+      "file_type": "document",
+      "source_file": "infra/docker/README.md",
+      "source_location": "L242",
+      "id": "docker_readme_desarrollo_sin_docker",
+      "community": 2,
+      "norm_label": "desarrollo sin docker"
+    },
+    {
+      "label": "Produccion",
+      "file_type": "document",
+      "source_file": "infra/docker/README.md",
+      "source_location": "L259",
+      "id": "docker_readme_produccion",
+      "community": 2,
+      "norm_label": "produccion"
+    }
+  ],
+  "links": [
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "infra/docker/keycloak/realms/ticket-realm.json",
+      "source_location": "L37",
+      "weight": 1.0,
+      "source": "infra_docker_keycloak_realms_ticket_realm_json",
+      "target": "realms_ticket_realm_accesscodelifespan",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "infra/docker/keycloak/realms/ticket-realm.json",
+      "source_location": "L39",
+      "weight": 1.0,
+      "source": "infra_docker_keycloak_realms_ticket_realm_json",
+      "target": "realms_ticket_realm_accesscodelifespanlogin",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "infra/docker/keycloak/realms/ticket-realm.json",
+      "source_location": "L38",
+      "weight": 1.0,
+      "source": "infra_docker_keycloak_realms_ticket_realm_json",
+      "target": "realms_ticket_realm_accesscodelifespanuseraction",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "infra/docker/keycloak/realms/ticket-realm.json",
+      "source_location": "L24",
+      "weight": 1.0,
+      "source": "infra_docker_keycloak_realms_ticket_realm_json",
+      "target": "realms_ticket_realm_accesstokenlifespan",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "infra/docker/keycloak/realms/ticket-realm.json",
+      "source_location": "L25",
+      "weight": 1.0,
+      "source": "infra_docker_keycloak_realms_ticket_realm_json",
+      "target": "realms_ticket_realm_accesstokenlifespanforimplicitflow",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "infra/docker/keycloak/realms/ticket-realm.json",
+      "source_location": "L40",
+      "weight": 1.0,
+      "source": "infra_docker_keycloak_realms_ticket_realm_json",
+      "target": "realms_ticket_realm_actiontokengeneratedbyadminlifespan",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "infra/docker/keycloak/realms/ticket-realm.json",
+      "source_location": "L41",
+      "weight": 1.0,
+      "source": "infra_docker_keycloak_realms_ticket_realm_json",
+      "target": "realms_ticket_realm_actiontokengeneratedbyuserlifespan",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "infra/docker/keycloak/realms/ticket-realm.json",
+      "source_location": "L16",
+      "weight": 1.0,
+      "source": "infra_docker_keycloak_realms_ticket_realm_json",
+      "target": "realms_ticket_realm_bruteforceprotected",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "infra/docker/keycloak/realms/ticket-realm.json",
+      "source_location": "L35",
+      "weight": 1.0,
+      "source": "infra_docker_keycloak_realms_ticket_realm_json",
+      "target": "realms_ticket_realm_clientofflinesessionidletimeout",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "infra/docker/keycloak/realms/ticket-realm.json",
+      "source_location": "L36",
+      "weight": 1.0,
+      "source": "infra_docker_keycloak_realms_ticket_realm_json",
+      "target": "realms_ticket_realm_clientofflinesessionmaxlifespan",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "infra/docker/keycloak/realms/ticket-realm.json",
+      "source_location": "L124",
+      "weight": 1.0,
+      "source": "infra_docker_keycloak_realms_ticket_realm_json",
+      "target": "realms_ticket_realm_clients",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "infra/docker/keycloak/realms/ticket-realm.json",
+      "source_location": "L33",
+      "weight": 1.0,
+      "source": "infra_docker_keycloak_realms_ticket_realm_json",
+      "target": "realms_ticket_realm_clientsessionidletimeout",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "infra/docker/keycloak/realms/ticket-realm.json",
+      "source_location": "L34",
+      "weight": 1.0,
+      "source": "infra_docker_keycloak_realms_ticket_realm_json",
+      "target": "realms_ticket_realm_clientsessionmaxlifespan",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "infra/docker/keycloak/realms/ticket-realm.json",
+      "source_location": "L44",
+      "weight": 1.0,
+      "source": "infra_docker_keycloak_realms_ticket_realm_json",
+      "target": "realms_ticket_realm_defaultrole",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "infra/docker/keycloak/realms/ticket-realm.json",
+      "source_location": "L4",
+      "weight": 1.0,
+      "source": "infra_docker_keycloak_realms_ticket_realm_json",
+      "target": "realms_ticket_realm_displayname",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "infra/docker/keycloak/realms/ticket-realm.json",
+      "source_location": "L5",
+      "weight": 1.0,
+      "source": "infra_docker_keycloak_realms_ticket_realm_json",
+      "target": "realms_ticket_realm_displaynamehtml",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "infra/docker/keycloak/realms/ticket-realm.json",
+      "source_location": "L13",
+      "weight": 1.0,
+      "source": "infra_docker_keycloak_realms_ticket_realm_json",
+      "target": "realms_ticket_realm_duplicateemailsallowed",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "infra/docker/keycloak/realms/ticket-realm.json",
+      "source_location": "L15",
+      "weight": 1.0,
+      "source": "infra_docker_keycloak_realms_ticket_realm_json",
+      "target": "realms_ticket_realm_editusernameallowed",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "infra/docker/keycloak/realms/ticket-realm.json",
+      "source_location": "L6",
+      "weight": 1.0,
+      "source": "infra_docker_keycloak_realms_ticket_realm_json",
+      "target": "realms_ticket_realm_enabled",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "infra/docker/keycloak/realms/ticket-realm.json",
+      "source_location": "L23",
+      "weight": 1.0,
+      "source": "infra_docker_keycloak_realms_ticket_realm_json",
+      "target": "realms_ticket_realm_failurefactor",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "infra/docker/keycloak/realms/ticket-realm.json",
+      "source_location": "L2",
+      "weight": 1.0,
+      "source": "infra_docker_keycloak_realms_ticket_realm_json",
+      "target": "realms_ticket_realm_id",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "infra/docker/keycloak/realms/ticket-realm.json",
+      "source_location": "L12",
+      "weight": 1.0,
+      "source": "infra_docker_keycloak_realms_ticket_realm_json",
+      "target": "realms_ticket_realm_loginwithemailallowed",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "infra/docker/keycloak/realms/ticket-realm.json",
+      "source_location": "L22",
+      "weight": 1.0,
+      "source": "infra_docker_keycloak_realms_ticket_realm_json",
+      "target": "realms_ticket_realm_maxdeltatimeseconds",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "infra/docker/keycloak/realms/ticket-realm.json",
+      "source_location": "L18",
+      "weight": 1.0,
+      "source": "infra_docker_keycloak_realms_ticket_realm_json",
+      "target": "realms_ticket_realm_maxfailurewaitseconds",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "infra/docker/keycloak/realms/ticket-realm.json",
+      "source_location": "L19",
+      "weight": 1.0,
+      "source": "infra_docker_keycloak_realms_ticket_realm_json",
+      "target": "realms_ticket_realm_minimumquickloginwaitseconds",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "infra/docker/keycloak/realms/ticket-realm.json",
+      "source_location": "L42",
+      "weight": 1.0,
+      "source": "infra_docker_keycloak_realms_ticket_realm_json",
+      "target": "realms_ticket_realm_oauth2devicecodelifespan",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "infra/docker/keycloak/realms/ticket-realm.json",
+      "source_location": "L43",
+      "weight": 1.0,
+      "source": "infra_docker_keycloak_realms_ticket_realm_json",
+      "target": "realms_ticket_realm_oauth2devicepollinginterval",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "infra/docker/keycloak/realms/ticket-realm.json",
+      "source_location": "L30",
+      "weight": 1.0,
+      "source": "infra_docker_keycloak_realms_ticket_realm_json",
+      "target": "realms_ticket_realm_offlinesessionidletimeout",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "infra/docker/keycloak/realms/ticket-realm.json",
+      "source_location": "L32",
+      "weight": 1.0,
+      "source": "infra_docker_keycloak_realms_ticket_realm_json",
+      "target": "realms_ticket_realm_offlinesessionmaxlifespan",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "infra/docker/keycloak/realms/ticket-realm.json",
+      "source_location": "L31",
+      "weight": 1.0,
+      "source": "infra_docker_keycloak_realms_ticket_realm_json",
+      "target": "realms_ticket_realm_offlinesessionmaxlifespanenabled",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "infra/docker/keycloak/realms/ticket-realm.json",
+      "source_location": "L17",
+      "weight": 1.0,
+      "source": "infra_docker_keycloak_realms_ticket_realm_json",
+      "target": "realms_ticket_realm_permanentlockout",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "infra/docker/keycloak/realms/ticket-realm.json",
+      "source_location": "L21",
+      "weight": 1.0,
+      "source": "infra_docker_keycloak_realms_ticket_realm_json",
+      "target": "realms_ticket_realm_quicklogincheckmilliseconds",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "infra/docker/keycloak/realms/ticket-realm.json",
+      "source_location": "L3",
+      "weight": 1.0,
+      "source": "infra_docker_keycloak_realms_ticket_realm_json",
+      "target": "realms_ticket_realm_realm",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "infra/docker/keycloak/realms/ticket-realm.json",
+      "source_location": "L8",
+      "weight": 1.0,
+      "source": "infra_docker_keycloak_realms_ticket_realm_json",
+      "target": "realms_ticket_realm_registrationallowed",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "infra/docker/keycloak/realms/ticket-realm.json",
+      "source_location": "L9",
+      "weight": 1.0,
+      "source": "infra_docker_keycloak_realms_ticket_realm_json",
+      "target": "realms_ticket_realm_registrationemailasusername",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "infra/docker/keycloak/realms/ticket-realm.json",
+      "source_location": "L10",
+      "weight": 1.0,
+      "source": "infra_docker_keycloak_realms_ticket_realm_json",
+      "target": "realms_ticket_realm_rememberme",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "infra/docker/keycloak/realms/ticket-realm.json",
+      "source_location": "L48",
+      "weight": 1.0,
+      "source": "infra_docker_keycloak_realms_ticket_realm_json",
+      "target": "realms_ticket_realm_requiredcredentials",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "infra/docker/keycloak/realms/ticket-realm.json",
+      "source_location": "L14",
+      "weight": 1.0,
+      "source": "infra_docker_keycloak_realms_ticket_realm_json",
+      "target": "realms_ticket_realm_resetpasswordallowed",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "infra/docker/keycloak/realms/ticket-realm.json",
+      "source_location": "L108",
+      "weight": 1.0,
+      "source": "infra_docker_keycloak_realms_ticket_realm_json",
+      "target": "realms_ticket_realm_roles",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "infra/docker/keycloak/realms/ticket-realm.json",
+      "source_location": "L7",
+      "weight": 1.0,
+      "source": "infra_docker_keycloak_realms_ticket_realm_json",
+      "target": "realms_ticket_realm_sslrequired",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "infra/docker/keycloak/realms/ticket-realm.json",
+      "source_location": "L26",
+      "weight": 1.0,
+      "source": "infra_docker_keycloak_realms_ticket_realm_json",
+      "target": "realms_ticket_realm_ssosessionidletimeout",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "infra/docker/keycloak/realms/ticket-realm.json",
+      "source_location": "L28",
+      "weight": 1.0,
+      "source": "infra_docker_keycloak_realms_ticket_realm_json",
+      "target": "realms_ticket_realm_ssosessionidletimeoutrememberme",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "infra/docker/keycloak/realms/ticket-realm.json",
+      "source_location": "L27",
+      "weight": 1.0,
+      "source": "infra_docker_keycloak_realms_ticket_realm_json",
+      "target": "realms_ticket_realm_ssosessionmaxlifespan",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "infra/docker/keycloak/realms/ticket-realm.json",
+      "source_location": "L29",
+      "weight": 1.0,
+      "source": "infra_docker_keycloak_realms_ticket_realm_json",
+      "target": "realms_ticket_realm_ssosessionmaxlifespanrememberme",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "infra/docker/keycloak/realms/ticket-realm.json",
+      "source_location": "L49",
+      "weight": 1.0,
+      "source": "infra_docker_keycloak_realms_ticket_realm_json",
+      "target": "realms_ticket_realm_users",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "infra/docker/keycloak/realms/ticket-realm.json",
+      "source_location": "L11",
+      "weight": 1.0,
+      "source": "infra_docker_keycloak_realms_ticket_realm_json",
+      "target": "realms_ticket_realm_verifyemail",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "infra/docker/keycloak/realms/ticket-realm.json",
+      "source_location": "L20",
+      "weight": 1.0,
+      "source": "infra_docker_keycloak_realms_ticket_realm_json",
+      "target": "realms_ticket_realm_waitincrementseconds",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "infra/docker/keycloak/realms/ticket-realm.json",
+      "source_location": "L46",
+      "weight": 1.0,
+      "source": "realms_ticket_realm_defaultrole",
+      "target": "realms_ticket_realm_defaultrole_description",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "infra/docker/keycloak/realms/ticket-realm.json",
+      "source_location": "L45",
+      "weight": 1.0,
+      "source": "realms_ticket_realm_defaultrole",
+      "target": "realms_ticket_realm_defaultrole_name",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "infra/docker/keycloak/realms/ticket-realm.json",
+      "source_location": "L109",
+      "weight": 1.0,
+      "source": "realms_ticket_realm_roles",
+      "target": "realms_ticket_realm_roles_realm",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "README.md",
+      "source_location": "L1",
+      "weight": 1.0,
+      "source": "readme_md",
+      "target": "ticket_worskpace_readme_ticket_blockchain_portal_workspace",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "README.md",
+      "source_location": "L5",
+      "weight": 1.0,
+      "source": "ticket_worskpace_readme_ticket_blockchain_portal_workspace",
+      "target": "ticket_worskpace_readme_arquitectura",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "README.md",
+      "source_location": "L57",
+      "weight": 1.0,
+      "source": "ticket_worskpace_readme_ticket_blockchain_portal_workspace",
+      "target": "ticket_worskpace_readme_documentacion_de_arquitectura",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "README.md",
+      "source_location": "L98",
+      "weight": 1.0,
+      "source": "ticket_worskpace_readme_ticket_blockchain_portal_workspace",
+      "target": "ticket_worskpace_readme_estructura_del_workspace",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "README.md",
+      "source_location": "L26",
+      "weight": 1.0,
+      "source": "ticket_worskpace_readme_ticket_blockchain_portal_workspace",
+      "target": "ticket_worskpace_readme_inicio_rapido_con_docker",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "README.md",
+      "source_location": "L68",
+      "weight": 1.0,
+      "source": "ticket_worskpace_readme_ticket_blockchain_portal_workspace",
+      "target": "ticket_worskpace_readme_proyectos",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "README.md",
+      "source_location": "L87",
+      "weight": 1.0,
+      "source": "ticket_worskpace_readme_ticket_blockchain_portal_workspace",
+      "target": "ticket_worskpace_readme_stack_tecnologico",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "README.md",
+      "source_location": "L28",
+      "weight": 1.0,
+      "source": "ticket_worskpace_readme_inicio_rapido_con_docker",
+      "target": "ticket_worskpace_readme_1_configurar_variables_de_entorno",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "README.md",
+      "source_location": "L35",
+      "weight": 1.0,
+      "source": "ticket_worskpace_readme_inicio_rapido_con_docker",
+      "target": "ticket_worskpace_readme_2_levantar_toda_la_infraestructura",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "README.md",
+      "source_location": "L41",
+      "weight": 1.0,
+      "source": "ticket_worskpace_readme_inicio_rapido_con_docker",
+      "target": "ticket_worskpace_readme_3_acceder_a_los_servicios",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "README.md",
+      "source_location": "L70",
+      "weight": 1.0,
+      "source": "ticket_worskpace_readme_proyectos",
+      "target": "ticket_worskpace_readme_backend_services",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "README.md",
+      "source_location": "L80",
+      "weight": 1.0,
+      "source": "ticket_worskpace_readme_proyectos",
+      "target": "ticket_worskpace_readme_frontends",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/architecture/context-map.md",
+      "source_location": "L1",
+      "weight": 1.0,
+      "source": "docs_architecture_context_map_md",
+      "target": "architecture_context_map_context_map_ticket_blockchain_portal",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/architecture/context-map.md",
+      "source_location": "L365",
+      "weight": 1.0,
+      "source": "architecture_context_map_context_map_ticket_blockchain_portal",
+      "target": "architecture_context_map_anti_corruption_layers",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/architecture/context-map.md",
+      "source_location": "L3",
+      "weight": 1.0,
+      "source": "architecture_context_map_context_map_ticket_blockchain_portal",
+      "target": "architecture_context_map_bounded_contexts",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/architecture/context-map.md",
+      "source_location": "L220",
+      "weight": 1.0,
+      "source": "architecture_context_map_context_map_ticket_blockchain_portal",
+      "target": "architecture_context_map_context_map_relaciones_ddd",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/architecture/context-map.md",
+      "source_location": "L387",
+      "weight": 1.0,
+      "source": "architecture_context_map_context_map_ticket_blockchain_portal",
+      "target": "architecture_context_map_data_ownership_matrix",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/architecture/context-map.md",
+      "source_location": "L270",
+      "weight": 1.0,
+      "source": "architecture_context_map_context_map_ticket_blockchain_portal",
+      "target": "architecture_context_map_detalle_de_relaciones",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/architecture/context-map.md",
+      "source_location": "L404",
+      "weight": 1.0,
+      "source": "architecture_context_map_context_map_ticket_blockchain_portal",
+      "target": "architecture_context_map_flujo_de_consistencia_cross_service",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/architecture/context-map.md",
+      "source_location": "L342",
+      "weight": 1.0,
+      "source": "architecture_context_map_context_map_ticket_blockchain_portal",
+      "target": "architecture_context_map_shared_kernel",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/architecture/context-map.md",
+      "source_location": "L5",
+      "weight": 1.0,
+      "source": "architecture_context_map_bounded_contexts",
+      "target": "architecture_context_map_1_identity_access_context",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/architecture/context-map.md",
+      "source_location": "L34",
+      "weight": 1.0,
+      "source": "architecture_context_map_bounded_contexts",
+      "target": "architecture_context_map_2_event_catalog_context",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/architecture/context-map.md",
+      "source_location": "L64",
+      "weight": 1.0,
+      "source": "architecture_context_map_bounded_contexts",
+      "target": "architecture_context_map_3_purchase_order_context",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/architecture/context-map.md",
+      "source_location": "L95",
+      "weight": 1.0,
+      "source": "architecture_context_map_bounded_contexts",
+      "target": "architecture_context_map_4_payment_context",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/architecture/context-map.md",
+      "source_location": "L122",
+      "weight": 1.0,
+      "source": "architecture_context_map_bounded_contexts",
+      "target": "architecture_context_map_5_blockchain_context",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/architecture/context-map.md",
+      "source_location": "L158",
+      "weight": 1.0,
+      "source": "architecture_context_map_bounded_contexts",
+      "target": "architecture_context_map_6_admin_portal_context",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/architecture/context-map.md",
+      "source_location": "L186",
+      "weight": 1.0,
+      "source": "architecture_context_map_bounded_contexts",
+      "target": "architecture_context_map_7_public_portal_context",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/architecture/context-map.md",
+      "source_location": "L272",
+      "weight": 1.0,
+      "source": "architecture_context_map_detalle_de_relaciones",
+      "target": "architecture_context_map_1_gateway_identity_access_conformist",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/architecture/context-map.md",
+      "source_location": "L282",
+      "weight": 1.0,
+      "source": "architecture_context_map_detalle_de_relaciones",
+      "target": "architecture_context_map_2_gateway_todos_los_microservicios_open_host_service",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/architecture/context-map.md",
+      "source_location": "L292",
+      "weight": 1.0,
+      "source": "architecture_context_map_detalle_de_relaciones",
+      "target": "architecture_context_map_3_purchase_order_payment_customer_supplier",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/architecture/context-map.md",
+      "source_location": "L305",
+      "weight": 1.0,
+      "source": "architecture_context_map_detalle_de_relaciones",
+      "target": "architecture_context_map_4_purchase_order_blockchain_customer_supplier",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/architecture/context-map.md",
+      "source_location": "L318",
+      "weight": 1.0,
+      "source": "architecture_context_map_detalle_de_relaciones",
+      "target": "architecture_context_map_5_event_catalog_blockchain_customer_supplier",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/architecture/context-map.md",
+      "source_location": "L329",
+      "weight": 1.0,
+      "source": "architecture_context_map_detalle_de_relaciones",
+      "target": "architecture_context_map_6_frontends_gateway_conformist",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/architecture/context-map.md",
+      "source_location": "L344",
+      "weight": 1.0,
+      "source": "architecture_context_map_shared_kernel",
+      "target": "architecture_context_map_jwt_claims_shared_entre_todos_los_contextos",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/architecture/context-map.md",
+      "source_location": "L355",
+      "weight": 1.0,
+      "source": "architecture_context_map_shared_kernel",
+      "target": "architecture_context_map_openapi_como_published_language",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/architecture/context-map.md",
+      "source_location": "L367",
+      "weight": 1.0,
+      "source": "architecture_context_map_anti_corruption_layers",
+      "target": "architecture_context_map_1_paymentserviceadapter_en_ms_ticket_management",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/architecture/context-map.md",
+      "source_location": "L373",
+      "weight": 1.0,
+      "source": "architecture_context_map_anti_corruption_layers",
+      "target": "architecture_context_map_2_criptoserviceadapter_en_ms_ticket_management",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/architecture/context-map.md",
+      "source_location": "L379",
+      "weight": 1.0,
+      "source": "architecture_context_map_anti_corruption_layers",
+      "target": "architecture_context_map_3_keycloakauthadapter_en_ms_ticket_user",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/architecture/context-map.md",
+      "source_location": "L406",
+      "weight": 1.0,
+      "source": "architecture_context_map_flujo_de_consistencia_cross_service",
+      "target": "architecture_context_map_flujo_de_compra_saga_implicita",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/architecture/integration-map.md",
+      "source_location": "L1",
+      "weight": 1.0,
+      "source": "docs_architecture_integration_map_md",
+      "target": "architecture_integration_map_integration_map_ticket_blockchain_portal",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/architecture/integration-map.md",
+      "source_location": "L37",
+      "weight": 1.0,
+      "source": "architecture_integration_map_integration_map_ticket_blockchain_portal",
+      "target": "architecture_integration_map_api_contracts",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/architecture/integration-map.md",
+      "source_location": "L314",
+      "weight": 1.0,
+      "source": "architecture_integration_map_integration_map_ticket_blockchain_portal",
+      "target": "architecture_integration_map_cors_configuration",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/architecture/integration-map.md",
+      "source_location": "L9",
+      "weight": 1.0,
+      "source": "architecture_integration_map_integration_map_ticket_blockchain_portal",
+      "target": "architecture_integration_map_gateway_routing",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/architecture/integration-map.md",
+      "source_location": "L165",
+      "weight": 1.0,
+      "source": "architecture_integration_map_integration_map_ticket_blockchain_portal",
+      "target": "architecture_integration_map_integraciones_service_to_service",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/architecture/integration-map.md",
+      "source_location": "L408",
+      "weight": 1.0,
+      "source": "architecture_integration_map_integration_map_ticket_blockchain_portal",
+      "target": "architecture_integration_map_migraciones_de_base_de_datos_flyway",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/architecture/integration-map.md",
+      "source_location": "L443",
+      "weight": 1.0,
+      "source": "architecture_integration_map_integration_map_ticket_blockchain_portal",
+      "target": "architecture_integration_map_observabilidad",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/architecture/integration-map.md",
+      "source_location": "L3",
+      "weight": 1.0,
+      "source": "architecture_integration_map_integration_map_ticket_blockchain_portal",
+      "target": "architecture_integration_map_overview",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/architecture/integration-map.md",
+      "source_location": "L467",
+      "weight": 1.0,
+      "source": "architecture_integration_map_integration_map_ticket_blockchain_portal",
+      "target": "architecture_integration_map_pending_integrations",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/architecture/integration-map.md",
+      "source_location": "L280",
+      "weight": 1.0,
+      "source": "architecture_integration_map_integration_map_ticket_blockchain_portal",
+      "target": "architecture_integration_map_politicas_de_comunicacion",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/architecture/integration-map.md",
+      "source_location": "L335",
+      "weight": 1.0,
+      "source": "architecture_integration_map_integration_map_ticket_blockchain_portal",
+      "target": "architecture_integration_map_variables_de_entorno_por_servicio",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/architecture/integration-map.md",
+      "source_location": "L11",
+      "weight": 1.0,
+      "source": "architecture_integration_map_gateway_routing",
+      "target": "architecture_integration_map_configuracion_actual_gateway_ticket_routeconfig_kt",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/architecture/integration-map.md",
+      "source_location": "L20",
+      "weight": 1.0,
+      "source": "architecture_integration_map_gateway_routing",
+      "target": "architecture_integration_map_seguridad_del_gateway_gateway_ticket_securityconfig_kt",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/architecture/integration-map.md",
+      "source_location": "L39",
+      "weight": 1.0,
+      "source": "architecture_integration_map_api_contracts",
+      "target": "architecture_integration_map_1_ms_ticket_user_puerto_8380",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/architecture/integration-map.md",
+      "source_location": "L65",
+      "weight": 1.0,
+      "source": "architecture_integration_map_api_contracts",
+      "target": "architecture_integration_map_2_ms_ticket_management_puerto_8280",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/architecture/integration-map.md",
+      "source_location": "L105",
+      "weight": 1.0,
+      "source": "architecture_integration_map_api_contracts",
+      "target": "architecture_integration_map_3_ms_ticket_payment_puerto_8182",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/architecture/integration-map.md",
+      "source_location": "L129",
+      "weight": 1.0,
+      "source": "architecture_integration_map_api_contracts",
+      "target": "architecture_integration_map_4_ms_ticket_cripto_puerto_8183",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/architecture/integration-map.md",
+      "source_location": "L43",
+      "weight": 1.0,
+      "source": "architecture_integration_map_1_ms_ticket_user_puerto_8380",
+      "target": "architecture_integration_map_endpoints",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/architecture/integration-map.md",
+      "source_location": "L53",
+      "weight": 1.0,
+      "source": "architecture_integration_map_1_ms_ticket_user_puerto_8380",
+      "target": "architecture_integration_map_error_contract",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/architecture/integration-map.md",
+      "source_location": "L84",
+      "weight": 1.0,
+      "source": "architecture_integration_map_2_ms_ticket_management_puerto_8280",
+      "target": "architecture_integration_map_endpoints_de_administracion",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/architecture/integration-map.md",
+      "source_location": "L76",
+      "weight": 1.0,
+      "source": "architecture_integration_map_2_ms_ticket_management_puerto_8280",
+      "target": "architecture_integration_map_endpoints_de_compra",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/architecture/integration-map.md",
+      "source_location": "L69",
+      "weight": 1.0,
+      "source": "architecture_integration_map_2_ms_ticket_management_puerto_8280",
+      "target": "architecture_integration_map_endpoints_publicos_catalogo",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/architecture/integration-map.md",
+      "source_location": "L91",
+      "weight": 1.0,
+      "source": "architecture_integration_map_2_ms_ticket_management_puerto_8280",
+      "target": "architecture_integration_map_error_contract_91",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/architecture/integration-map.md",
+      "source_location": "L109",
+      "weight": 1.0,
+      "source": "architecture_integration_map_3_ms_ticket_payment_puerto_8182",
+      "target": "architecture_integration_map_endpoints_109",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/architecture/integration-map.md",
+      "source_location": "L117",
+      "weight": 1.0,
+      "source": "architecture_integration_map_3_ms_ticket_payment_puerto_8182",
+      "target": "architecture_integration_map_error_contract_117",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/architecture/integration-map.md",
+      "source_location": "L140",
+      "weight": 1.0,
+      "source": "architecture_integration_map_4_ms_ticket_cripto_puerto_8183",
+      "target": "architecture_integration_map_endpoints_de_contratos",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/architecture/integration-map.md",
+      "source_location": "L147",
+      "weight": 1.0,
+      "source": "architecture_integration_map_4_ms_ticket_cripto_puerto_8183",
+      "target": "architecture_integration_map_endpoints_de_minteo",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/architecture/integration-map.md",
+      "source_location": "L133",
+      "weight": 1.0,
+      "source": "architecture_integration_map_4_ms_ticket_cripto_puerto_8183",
+      "target": "architecture_integration_map_endpoints_de_wallets",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/architecture/integration-map.md",
+      "source_location": "L154",
+      "weight": 1.0,
+      "source": "architecture_integration_map_4_ms_ticket_cripto_puerto_8183",
+      "target": "architecture_integration_map_error_contract_154",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/architecture/integration-map.md",
+      "source_location": "L167",
+      "weight": 1.0,
+      "source": "architecture_integration_map_integraciones_service_to_service",
+      "target": "architecture_integration_map_1_ms_ticket_management_ms_ticket_payment",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/architecture/integration-map.md",
+      "source_location": "L202",
+      "weight": 1.0,
+      "source": "architecture_integration_map_integraciones_service_to_service",
+      "target": "architecture_integration_map_2_ms_ticket_management_ms_ticket_cripto",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/architecture/integration-map.md",
+      "source_location": "L231",
+      "weight": 1.0,
+      "source": "architecture_integration_map_integraciones_service_to_service",
+      "target": "architecture_integration_map_3_ms_ticket_management_aws_s3",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/architecture/integration-map.md",
+      "source_location": "L244",
+      "weight": 1.0,
+      "source": "architecture_integration_map_integraciones_service_to_service",
+      "target": "architecture_integration_map_4_ms_ticket_user_keycloak",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/architecture/integration-map.md",
+      "source_location": "L256",
+      "weight": 1.0,
+      "source": "architecture_integration_map_integraciones_service_to_service",
+      "target": "architecture_integration_map_5_ms_ticket_payment_mercado_pago",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/architecture/integration-map.md",
+      "source_location": "L267",
+      "weight": 1.0,
+      "source": "architecture_integration_map_integraciones_service_to_service",
+      "target": "architecture_integration_map_6_ms_ticket_cripto_polygon_network",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/architecture/integration-map.md",
+      "source_location": "L302",
+      "weight": 1.0,
+      "source": "architecture_integration_map_politicas_de_comunicacion",
+      "target": "architecture_integration_map_circuit_breaker",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/architecture/integration-map.md",
+      "source_location": "L292",
+      "weight": 1.0,
+      "source": "architecture_integration_map_politicas_de_comunicacion",
+      "target": "architecture_integration_map_retry_policy",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/architecture/integration-map.md",
+      "source_location": "L282",
+      "weight": 1.0,
+      "source": "architecture_integration_map_politicas_de_comunicacion",
+      "target": "architecture_integration_map_timeouts_por_tipo_de_integracion",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/architecture/integration-map.md",
+      "source_location": "L316",
+      "weight": 1.0,
+      "source": "architecture_integration_map_cors_configuration",
+      "target": "architecture_integration_map_gateway_gateway_ticket",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/architecture/integration-map.md",
+      "source_location": "L327",
+      "weight": 1.0,
+      "source": "architecture_integration_map_cors_configuration",
+      "target": "architecture_integration_map_ms_ticket_management",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/architecture/integration-map.md",
+      "source_location": "L337",
+      "weight": 1.0,
+      "source": "architecture_integration_map_variables_de_entorno_por_servicio",
+      "target": "architecture_integration_map_gateway_ticket",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/architecture/integration-map.md",
+      "source_location": "L391",
+      "weight": 1.0,
+      "source": "architecture_integration_map_variables_de_entorno_por_servicio",
+      "target": "architecture_integration_map_ms_ticket_cripto",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/architecture/integration-map.md",
+      "source_location": "L361",
+      "weight": 1.0,
+      "source": "architecture_integration_map_variables_de_entorno_por_servicio",
+      "target": "architecture_integration_map_ms_ticket_management_361",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/architecture/integration-map.md",
+      "source_location": "L379",
+      "weight": 1.0,
+      "source": "architecture_integration_map_variables_de_entorno_por_servicio",
+      "target": "architecture_integration_map_ms_ticket_payment",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/architecture/integration-map.md",
+      "source_location": "L346",
+      "weight": 1.0,
+      "source": "architecture_integration_map_variables_de_entorno_por_servicio",
+      "target": "architecture_integration_map_ms_ticket_user",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/architecture/integration-map.md",
+      "source_location": "L433",
+      "weight": 1.0,
+      "source": "architecture_integration_map_migraciones_de_base_de_datos_flyway",
+      "target": "architecture_integration_map_ms_ticket_cripto_433",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/architecture/integration-map.md",
+      "source_location": "L416",
+      "weight": 1.0,
+      "source": "architecture_integration_map_migraciones_de_base_de_datos_flyway",
+      "target": "architecture_integration_map_ms_ticket_management_416",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/architecture/integration-map.md",
+      "source_location": "L427",
+      "weight": 1.0,
+      "source": "architecture_integration_map_migraciones_de_base_de_datos_flyway",
+      "target": "architecture_integration_map_ms_ticket_payment_427",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/architecture/integration-map.md",
+      "source_location": "L410",
+      "weight": 1.0,
+      "source": "architecture_integration_map_migraciones_de_base_de_datos_flyway",
+      "target": "architecture_integration_map_ms_ticket_user_410",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/architecture/integration-map.md",
+      "source_location": "L445",
+      "weight": 1.0,
+      "source": "architecture_integration_map_observabilidad",
+      "target": "architecture_integration_map_health_checks",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/architecture/integration-map.md",
+      "source_location": "L450",
+      "weight": 1.0,
+      "source": "architecture_integration_map_observabilidad",
+      "target": "architecture_integration_map_logging",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/architecture/integration-map.md",
+      "source_location": "L456",
+      "weight": 1.0,
+      "source": "architecture_integration_map_observabilidad",
+      "target": "architecture_integration_map_metrics",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/architecture/integration-map.md",
+      "source_location": "L469",
+      "weight": 1.0,
+      "source": "architecture_integration_map_pending_integrations",
+      "target": "architecture_integration_map_1_gateway_ms_ticket_payment",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/architecture/integration-map.md",
+      "source_location": "L473",
+      "weight": 1.0,
+      "source": "architecture_integration_map_pending_integrations",
+      "target": "architecture_integration_map_2_gateway_ms_ticket_cripto",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/architecture/integration-map.md",
+      "source_location": "L477",
+      "weight": 1.0,
+      "source": "architecture_integration_map_pending_integrations",
+      "target": "architecture_integration_map_3_gateway_security_ms_ticket_payment_y_ms_ticket_cripto",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/architecture/integration-map.md",
+      "source_location": "L481",
+      "weight": 1.0,
+      "source": "architecture_integration_map_pending_integrations",
+      "target": "architecture_integration_map_4_fr_ticket_gateway",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/architecture/integration-map.md",
+      "source_location": "L501",
+      "weight": 1.0,
+      "source": "architecture_integration_map_pending_integrations",
+      "target": "architecture_integration_map_5_fr_ticket_admin_gateway",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/architecture/system-landscape.md",
+      "source_location": "L1",
+      "weight": 1.0,
+      "source": "docs_architecture_system_landscape_md",
+      "target": "architecture_system_landscape_system_landscape_ticket_blockchain_portal",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/architecture/system-landscape.md",
+      "source_location": "L158",
+      "weight": 1.0,
+      "source": "architecture_system_landscape_system_landscape_ticket_blockchain_portal",
+      "target": "architecture_system_landscape_decisiones_arquitectonicas_clave",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/architecture/system-landscape.md",
+      "source_location": "L196",
+      "weight": 1.0,
+      "source": "architecture_system_landscape_system_landscape_ticket_blockchain_portal",
+      "target": "architecture_system_landscape_estado_del_workspace",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/architecture/system-landscape.md",
+      "source_location": "L173",
+      "weight": 1.0,
+      "source": "architecture_system_landscape_system_landscape_ticket_blockchain_portal",
+      "target": "architecture_system_landscape_flujo_principal_de_compra",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/architecture/system-landscape.md",
+      "source_location": "L9",
+      "weight": 1.0,
+      "source": "architecture_system_landscape_system_landscape_ticket_blockchain_portal",
+      "target": "architecture_system_landscape_modelo_c4_nivel_1_system_context",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/architecture/system-landscape.md",
+      "source_location": "L58",
+      "weight": 1.0,
+      "source": "architecture_system_landscape_system_landscape_ticket_blockchain_portal",
+      "target": "architecture_system_landscape_modelo_c4_nivel_2_containers",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/architecture/system-landscape.md",
+      "source_location": "L3",
+      "weight": 1.0,
+      "source": "architecture_system_landscape_system_landscape_ticket_blockchain_portal",
+      "target": "architecture_system_landscape_overview",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/architecture/system-landscape.md",
+      "source_location": "L143",
+      "weight": 1.0,
+      "source": "architecture_system_landscape_system_landscape_ticket_blockchain_portal",
+      "target": "architecture_system_landscape_ubiquitous_language",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/architecture/system-landscape.md",
+      "source_location": "L28",
+      "weight": 1.0,
+      "source": "architecture_system_landscape_modelo_c4_nivel_1_system_context",
+      "target": "architecture_system_landscape_diagrama_de_contexto",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/architecture/system-landscape.md",
+      "source_location": "L19",
+      "weight": 1.0,
+      "source": "architecture_system_landscape_modelo_c4_nivel_1_system_context",
+      "target": "architecture_system_landscape_sistemas_externos",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/architecture/system-landscape.md",
+      "source_location": "L11",
+      "weight": 1.0,
+      "source": "architecture_system_landscape_modelo_c4_nivel_1_system_context",
+      "target": "architecture_system_landscape_usuarios",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/architecture/system-landscape.md",
+      "source_location": "L60",
+      "weight": 1.0,
+      "source": "architecture_system_landscape_modelo_c4_nivel_2_containers",
+      "target": "architecture_system_landscape_contenedores_del_sistema",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/architecture/system-landscape.md",
+      "source_location": "L104",
+      "weight": 1.0,
+      "source": "architecture_system_landscape_modelo_c4_nivel_2_containers",
+      "target": "architecture_system_landscape_detalle_de_contenedores",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/architecture/system-landscape.md",
+      "source_location": "L113",
+      "weight": 1.0,
+      "source": "architecture_system_landscape_detalle_de_contenedores",
+      "target": "architecture_system_landscape_backend_services",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/architecture/system-landscape.md",
+      "source_location": "L123",
+      "weight": 1.0,
+      "source": "architecture_system_landscape_detalle_de_contenedores",
+      "target": "architecture_system_landscape_bases_de_datos",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/architecture/system-landscape.md",
+      "source_location": "L106",
+      "weight": 1.0,
+      "source": "architecture_system_landscape_detalle_de_contenedores",
+      "target": "architecture_system_landscape_frontends",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/architecture/system-landscape.md",
+      "source_location": "L132",
+      "weight": 1.0,
+      "source": "architecture_system_landscape_detalle_de_contenedores",
+      "target": "architecture_system_landscape_servicios_externos",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/architecture/system-landscape.md",
+      "source_location": "L198",
+      "weight": 1.0,
+      "source": "architecture_system_landscape_estado_del_workspace",
+      "target": "architecture_system_landscape_backend_services_198",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/architecture/system-landscape.md",
+      "source_location": "L208",
+      "weight": 1.0,
+      "source": "architecture_system_landscape_estado_del_workspace",
+      "target": "architecture_system_landscape_frontends_208",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/architecture/workspace-mapping.md",
+      "source_location": "L1",
+      "weight": 1.0,
+      "source": "docs_architecture_workspace_mapping_md",
+      "target": "architecture_workspace_mapping_workspace_mapping_ticket_blockchain_portal",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/architecture/workspace-mapping.md",
+      "source_location": "L409",
+      "weight": 1.0,
+      "source": "architecture_workspace_mapping_workspace_mapping_ticket_blockchain_portal",
+      "target": "architecture_workspace_mapping_ci_cd",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/architecture/workspace-mapping.md",
+      "source_location": "L357",
+      "weight": 1.0,
+      "source": "architecture_workspace_mapping_workspace_mapping_ticket_blockchain_portal",
+      "target": "architecture_workspace_mapping_convenciones_de_nomenclatura",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/architecture/workspace-mapping.md",
+      "source_location": "L54",
+      "weight": 1.0,
+      "source": "architecture_workspace_mapping_workspace_mapping_ticket_blockchain_portal",
+      "target": "architecture_workspace_mapping_detalle_por_proyecto",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/architecture/workspace-mapping.md",
+      "source_location": "L344",
+      "weight": 1.0,
+      "source": "architecture_workspace_mapping_workspace_mapping_ticket_blockchain_portal",
+      "target": "architecture_workspace_mapping_gitignore_del_workspace",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/architecture/workspace-mapping.md",
+      "source_location": "L383",
+      "weight": 1.0,
+      "source": "architecture_workspace_mapping_workspace_mapping_ticket_blockchain_portal",
+      "target": "architecture_workspace_mapping_infraestructura_compartida",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/architecture/workspace-mapping.md",
+      "source_location": "L33",
+      "weight": 1.0,
+      "source": "architecture_workspace_mapping_workspace_mapping_ticket_blockchain_portal",
+      "target": "architecture_workspace_mapping_mapeo_de_proyectos",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/architecture/workspace-mapping.md",
+      "source_location": "L3",
+      "weight": 1.0,
+      "source": "architecture_workspace_mapping_workspace_mapping_ticket_blockchain_portal",
+      "target": "architecture_workspace_mapping_overview",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/architecture/workspace-mapping.md",
+      "source_location": "L369",
+      "weight": 1.0,
+      "source": "architecture_workspace_mapping_workspace_mapping_ticket_blockchain_portal",
+      "target": "architecture_workspace_mapping_remote_repositories",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/architecture/workspace-mapping.md",
+      "source_location": "L35",
+      "weight": 1.0,
+      "source": "architecture_workspace_mapping_mapeo_de_proyectos",
+      "target": "architecture_workspace_mapping_backend_services",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/architecture/workspace-mapping.md",
+      "source_location": "L45",
+      "weight": 1.0,
+      "source": "architecture_workspace_mapping_mapeo_de_proyectos",
+      "target": "architecture_workspace_mapping_frontends",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/architecture/workspace-mapping.md",
+      "source_location": "L254",
+      "weight": 1.0,
+      "source": "architecture_workspace_mapping_detalle_por_proyecto",
+      "target": "architecture_workspace_mapping_fr_ticket",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/architecture/workspace-mapping.md",
+      "source_location": "L202",
+      "weight": 1.0,
+      "source": "architecture_workspace_mapping_detalle_por_proyecto",
+      "target": "architecture_workspace_mapping_fr_ticket_admin",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/architecture/workspace-mapping.md",
+      "source_location": "L56",
+      "weight": 1.0,
+      "source": "architecture_workspace_mapping_detalle_por_proyecto",
+      "target": "architecture_workspace_mapping_gateway_ticket",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/architecture/workspace-mapping.md",
+      "source_location": "L170",
+      "weight": 1.0,
+      "source": "architecture_workspace_mapping_detalle_por_proyecto",
+      "target": "architecture_workspace_mapping_ms_ticket_cripto",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/architecture/workspace-mapping.md",
+      "source_location": "L111",
+      "weight": 1.0,
+      "source": "architecture_workspace_mapping_detalle_por_proyecto",
+      "target": "architecture_workspace_mapping_ms_ticket_management",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/architecture/workspace-mapping.md",
+      "source_location": "L143",
+      "weight": 1.0,
+      "source": "architecture_workspace_mapping_detalle_por_proyecto",
+      "target": "architecture_workspace_mapping_ms_ticket_payment",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/architecture/workspace-mapping.md",
+      "source_location": "L84",
+      "weight": 1.0,
+      "source": "architecture_workspace_mapping_detalle_por_proyecto",
+      "target": "architecture_workspace_mapping_ms_ticket_user",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/architecture/workspace-mapping.md",
+      "source_location": "L385",
+      "weight": 1.0,
+      "source": "architecture_workspace_mapping_infraestructura_compartida",
+      "target": "architecture_workspace_mapping_docker_docker_compose",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/architecture/workspace-mapping.md",
+      "source_location": "L395",
+      "weight": 1.0,
+      "source": "architecture_workspace_mapping_infraestructura_compartida",
+      "target": "architecture_workspace_mapping_variables_de_entorno_compartidas",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "infra/docker/README.md",
+      "source_location": "L1",
+      "weight": 1.0,
+      "source": "infra_docker_readme_md",
+      "target": "docker_readme_infraestructura_docker_ticket_blockchain_portal",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "infra/docker/README.md",
+      "source_location": "L38",
+      "weight": 1.0,
+      "source": "docker_readme_infraestructura_docker_ticket_blockchain_portal",
+      "target": "docker_readme_bases_de_datos",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "infra/docker/README.md",
+      "source_location": "L100",
+      "weight": 1.0,
+      "source": "docker_readme_infraestructura_docker_ticket_blockchain_portal",
+      "target": "docker_readme_comandos_utiles",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "infra/docker/README.md",
+      "source_location": "L242",
+      "weight": 1.0,
+      "source": "docker_readme_infraestructura_docker_ticket_blockchain_portal",
+      "target": "docker_readme_desarrollo_sin_docker",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "infra/docker/README.md",
+      "source_location": "L5",
+      "weight": 1.0,
+      "source": "docker_readme_infraestructura_docker_ticket_blockchain_portal",
+      "target": "docker_readme_estructura",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "infra/docker/README.md",
+      "source_location": "L46",
+      "weight": 1.0,
+      "source": "docker_readme_infraestructura_docker_ticket_blockchain_portal",
+      "target": "docker_readme_inicio_rapido",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "infra/docker/README.md",
+      "source_location": "L161",
+      "weight": 1.0,
+      "source": "docker_readme_infraestructura_docker_ticket_blockchain_portal",
+      "target": "docker_readme_keycloak_configuracion",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "infra/docker/README.md",
+      "source_location": "L259",
+      "weight": 1.0,
+      "source": "docker_readme_infraestructura_docker_ticket_blockchain_portal",
+      "target": "docker_readme_produccion",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "infra/docker/README.md",
+      "source_location": "L18",
+      "weight": 1.0,
+      "source": "docker_readme_infraestructura_docker_ticket_blockchain_portal",
+      "target": "docker_readme_requisitos",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "infra/docker/README.md",
+      "source_location": "L25",
+      "weight": 1.0,
+      "source": "docker_readme_infraestructura_docker_ticket_blockchain_portal",
+      "target": "docker_readme_servicios",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "infra/docker/README.md",
+      "source_location": "L199",
+      "weight": 1.0,
+      "source": "docker_readme_infraestructura_docker_ticket_blockchain_portal",
+      "target": "docker_readme_troubleshooting",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "infra/docker/README.md",
+      "source_location": "L90",
+      "weight": 1.0,
+      "source": "docker_readme_infraestructura_docker_ticket_blockchain_portal",
+      "target": "docker_readme_usuarios_de_prueba_keycloak",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "infra/docker/README.md",
+      "source_location": "L48",
+      "weight": 1.0,
+      "source": "docker_readme_inicio_rapido",
+      "target": "docker_readme_1_configurar_variables_de_entorno",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "infra/docker/README.md",
+      "source_location": "L58",
+      "weight": 1.0,
+      "source": "docker_readme_inicio_rapido",
+      "target": "docker_readme_2_construir_y_levantar_todos_los_servicios",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "infra/docker/README.md",
+      "source_location": "L68",
+      "weight": 1.0,
+      "source": "docker_readme_inicio_rapido",
+      "target": "docker_readme_3_verificar_servicios",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "infra/docker/README.md",
+      "source_location": "L78",
+      "weight": 1.0,
+      "source": "docker_readme_inicio_rapido",
+      "target": "docker_readme_4_acceder_a_los_servicios",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "infra/docker/README.md",
+      "source_location": "L102",
+      "weight": 1.0,
+      "source": "docker_readme_comandos_utiles",
+      "target": "docker_readme_detener_servicios",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "infra/docker/README.md",
+      "source_location": "L135",
+      "weight": 1.0,
+      "source": "docker_readme_comandos_utiles",
+      "target": "docker_readme_ejecutar_comandos_dentro_de_contenedores",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "infra/docker/README.md",
+      "source_location": "L148",
+      "weight": 1.0,
+      "source": "docker_readme_comandos_utiles",
+      "target": "docker_readme_limpiar_todo",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "infra/docker/README.md",
+      "source_location": "L112",
+      "weight": 1.0,
+      "source": "docker_readme_comandos_utiles",
+      "target": "docker_readme_reconstruir_un_servicio_especifico",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "infra/docker/README.md",
+      "source_location": "L122",
+      "weight": 1.0,
+      "source": "docker_readme_comandos_utiles",
+      "target": "docker_readme_ver_logs",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "infra/docker/README.md",
+      "source_location": "L183",
+      "weight": 1.0,
+      "source": "docker_readme_keycloak_configuracion",
+      "target": "docker_readme_actualizar_configuracion_de_keycloak",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "infra/docker/README.md",
+      "source_location": "L163",
+      "weight": 1.0,
+      "source": "docker_readme_keycloak_configuracion",
+      "target": "docker_readme_realm_ticket",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "infra/docker/README.md",
+      "source_location": "L217",
+      "weight": 1.0,
+      "source": "docker_readme_troubleshooting",
+      "target": "docker_readme_error_de_conexion_a_postgresql",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "infra/docker/README.md",
+      "source_location": "L209",
+      "weight": 1.0,
+      "source": "docker_readme_troubleshooting",
+      "target": "docker_readme_keycloak_no_importa_el_realm",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "infra/docker/README.md",
+      "source_location": "L225",
+      "weight": 1.0,
+      "source": "docker_readme_troubleshooting",
+      "target": "docker_readme_los_microservicios_no_se_conectan_a_keycloak",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "infra/docker/README.md",
+      "source_location": "L201",
+      "weight": 1.0,
+      "source": "docker_readme_troubleshooting",
+      "target": "docker_readme_los_servicios_no_se_conectan_entre_si",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "infra/docker/README.md",
+      "source_location": "L233",
+      "weight": 1.0,
+      "source": "docker_readme_troubleshooting",
+      "target": "docker_readme_puerto_en_uso",
+      "confidence_score": 1.0
+    }
+  ],
+  "hyperedges": [],
+  "built_at_commit": "9d35a03714dbc26913df4d28c63c302073a23466"
+}

@@ -47,7 +47,7 @@ ticket-worskpace/
 | Proyecto | Ruta Relativa | Stack | Puerto | Bounded Context | Remote Repo | Estado |
 |----------|---------------|-------|--------|-----------------|-------------|--------|
 | `fr-ticket-admin` | `projects/fr-ticket-admin` | Next.js + Refine + shadcn/ui | 3001 | Admin Portal | *(por definir)* | ✅ Operativo |
-| `fr-ticket` | `projects/fr-ticket` | *(por definir)* | 3000 | Public Portal | *(por definir)* | 🚧 Vacio |
+| `fr-ticket` | `projects/fr-ticket` | Next.js 15 + React 19 + Tailwind CSS v4 | 3000 | Public Portal | *(por definir)* | ✅ Operativo |
 
 ---
 
@@ -206,12 +206,33 @@ ticket-worskpace/
 **Owner Tecnico:** Equipo Frontend
 **Owner Funcional:** Equipo de Operaciones
 
-**Decisiones clave:**
+**Stack Tecnologico:**
 - Next.js 15 + App Router
 - Refine framework para CRUD admin
 - shadcn/ui + Radix UI para componentes
 - Tailwind CSS v4
 - Docker para deployment
+
+**Arquitectura:**
+```
+src/
+├── app/                    # Next.js App Router
+│   ├── page.tsx            # Pagina principal (dashboard)
+│   ├── events/             # CRUD de eventos
+│   ├── users/              # Gestion de usuarios
+│   ├── login/              # Login
+│   └── layout.tsx          # Layout principal
+├── components/             # Componentes reutilizables
+├── services/               # Servicios de API via Gateway
+├── providers/              # Refine y Auth providers
+└── utils/                  # Utilidades
+```
+
+**Funcionalidades Implementadas:**
+- ✅ CRUD de eventos (crear, editar, publicar)
+- ✅ Listado y gestion de usuarios
+- ✅ Login con Keycloak
+- ✅ Panel de administracion con Refine
 
 **Archivos clave:**
 - `src/app/page.tsx` - Pagina principal
@@ -222,9 +243,11 @@ ticket-worskpace/
 - `Dockerfile` - Containerizacion
 
 **Pendientes:**
+- [ ] Completar README del proyecto con documentacion detallada
 - [ ] Completar funcionalidades de validacion QR
 - [ ] Dashboard de estadisticas
-- [ ] Gestion de imagenes de eventos
+- [ ] Gestion de imagenes de eventos (S3)
+- [ ] Agregar tests unitarios y de integracion
 
 ---
 
@@ -235,16 +258,86 @@ ticket-worskpace/
 **Owner Tecnico:** Equipo Frontend
 **Owner Funcional:** Equipo de Producto
 
-**Estado:** Carpeta creada, solo contiene README. Sin codigo implementado.
+**Stack Tecnologico:**
+- Next.js 15 + App Router
+- React 19 + TypeScript
+- Tailwind CSS v4
+- React Hook Form + Zod (validacion)
+- Axios (API client)
+- FontAwesome (iconos)
+- Mercado Pago SDK React
+- QRCode.react (generacion de QR)
+- Embla Carousel (carrusel de imagenes)
+
+**Arquitectura:**
+```
+src/
+├── app/                    # Next.js App Router
+│   ├── page.tsx            # Home - Catalogo de eventos
+│   ├── events/[id]/        # Detalle de evento
+│   ├── login/              # Login de usuarios
+│   ├── register/           # Registro de usuarios
+│   ├── checkout/           # Checkout y pago
+│   ├── my-tickets/         # Mis boletas (auth requerida)
+│   ├── profile/            # Perfil de usuario
+│   ├── layout.tsx          # Layout principal
+│   └── providers.tsx       # Providers de contexto
+├── components/             # Componentes reutilizables
+│   ├── auth/               # LoginForm, RegisterForm
+│   ├── events/             # EventCard, EventDetail
+│   ├── checkout/           # CheckoutForm, SeatSelector
+│   ├── tickets/            # TicketCard, QRDisplay
+│   ├── profile/            # ProfileForm
+│   ├── layout/             # Header, Footer, Navbar
+│   └── ui/                 # Spinner, Alert, Button, etc.
+├── services/               # Servicios de API
+│   ├── api-client.ts       # Axios client con interceptors
+│   ├── auth.service.ts     # Login, registro, session
+│   ├── events.service.ts   # Catalogo, detalle evento
+│   ├── purchase.service.ts # Checkout
+│   ├── tickets.service.ts  # Mis boletas, QR
+│   └── profile.service.ts  # Perfil de usuario
+├── contexts/               # React contexts (auth, etc.)
+├── hooks/                  # Custom hooks (useEvents, useAuth, etc.)
+├── types/                  # TypeScript interfaces
+└── utils/                  # Utilidades
+```
+
+**Funcionalidades Implementadas:**
+- ✅ Catalogo publico de eventos (home page con grid)
+- ✅ Detalle de evento con seleccion de ubicacion y cantidad
+- ✅ Registro y login de usuarios
+- ✅ Checkout con integracion Mercado Pago
+- ✅ Perfil de usuario (ver y actualizar datos)
+- ✅ "Mis Boletas" con visualizacion de tickets
+- ✅ QR dinamico para validacion en puerta
+- ✅ Proteccion de rutas autenticadas
+- ✅ Integracion con Gateway via API client centralizado
+
+**Archivos clave:**
+- `src/app/page.tsx` - Home page con catalogo
+- `src/app/events/` - Detalle de eventos
+- `src/app/checkout/` - Flujo de checkout
+- `src/app/my-tickets/` - Mis boletas
+- `src/app/profile/` - Perfil de usuario
+- `src/services/api-client.ts` - API client con interceptors
+- `src/services/auth.service.ts` - Servicio de autenticacion
+- `src/services/events.service.ts` - Servicio de eventos
+- `src/services/purchase.service.ts` - Servicio de compra
+- `src/services/tickets.service.ts` - Servicio de boletas
+- `Dockerfile` - Containerizacion
+
+**Variables de Entorno:**
+| Variable | Default | Descripcion |
+|----------|---------|-------------|
+| `NEXT_PUBLIC_API_URL` | `http://localhost:8180` | URL del API Gateway |
+| `NEXT_PUBLIC_MP_PUBLIC_KEY` | *(requerido)* | Public key de Mercado Pago |
 
 **Pendientes:**
-- [ ] Definir stack tecnologico
-- [ ] Definir arquitectura y componentes
-- [ ] Implementar catalogo publico
-- [ ] Implementar registro/login
-- [ ] Implementar checkout
-- [ ] Implementar perfil de usuario y "Mis Boletas"
-- [ ] Implementar visualizacion de QR
+- [ ] Agregar tests unitarios y de integracion
+- [ ] Mejorar manejo de errores y estados de loading
+- [ ] Agregar paginacion en catalogo de eventos
+- [ ] Implementar busqueda y filtros de eventos
 
 ---
 
@@ -282,7 +375,7 @@ Esto mantiene el repo de arquitectura limpio y permite que cada proyecto tenga s
 | `ms-ticket-management` | *(por configurar)* | *(por definir)* |
 | `ms-ticket-payment` | *(por configurar)* | *(por definir)* |
 | `ms-ticket-cripto` | *(por configurar)* | *(por definir)* |
-| `fr-ticket-admin` | *(por configurar)* | *(por definir)* |
+| `fr-ticket-admin` | `https://gitlab.com/criptopass1-group/fr-ticket-admin` | GitLab |
 | `fr-ticket` | *(por configurar)* | *(por definir)* |
 
 ---
@@ -308,6 +401,8 @@ Esto mantiene el repo de arquitectura limpio y permite que cada proyecto tenga s
 | `DB_USER` | Todos los MS | Usuario de PostgreSQL |
 | `DB_PASSWORD` | Todos los MS | Password de PostgreSQL |
 | `KEYCLOAK_URL` | Gateway, ms-ticket-user, ms-ticket-cripto | URL de Keycloak |
+| `NEXT_PUBLIC_API_URL` | fr-ticket, fr-ticket-admin | URL del API Gateway |
+| `NEXT_PUBLIC_MP_PUBLIC_KEY` | fr-ticket | Public key de Mercado Pago |
 
 ---
 

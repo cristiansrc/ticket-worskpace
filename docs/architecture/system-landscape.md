@@ -107,7 +107,7 @@ Portal de venta de boletas en linea con tecnologia blockchain (Polygon) para la 
 
 | Contenedor | Tecnologia | Puerto | Descripcion | Estado |
 |------------|------------|--------|-------------|--------|
-| `fr-ticket` | Next.js + React + Tailwind | 3000 | Portal publico de venta de boletas. Catalogo, checkout, perfil de usuario, mis boletas. | **PENDIENTE** |
+| `fr-ticket` | Next.js + React + Tailwind | 3000 | Portal publico de venta de boletas. Catalogo, checkout, perfil de usuario, mis boletas. | ✅ Funcional |
 | `fr-ticket-admin` | Next.js + Refine + shadcn/ui | 3001 | Panel de administracion. CRUD de eventos, gestion de usuarios, validacion QR, dashboard. | ✅ Funcional |
 
 #### Backend Services
@@ -124,9 +124,9 @@ Portal de venta de boletas en linea con tecnologia blockchain (Polygon) para la 
 
 | Base de Datos | Motor | Owner | Datos |
 |---------------|-------|-------|-------|
-| `ticket_db` | PostgreSQL | ms-ticket-management | Eventos, ubicaciones, ordenes, imagenes |
+| `ms_ticket_management` | PostgreSQL | ms-ticket-management | Eventos, ubicaciones, ordenes, imagenes |
 | `ticket_db` | PostgreSQL | ms-ticket-payment | Pagos, transacciones Mercado Pago |
-| `ticket_db` | PostgreSQL | ms-ticket-cripto | Wallets, contratos, minteos |
+| `ms_ticket_cripto` | PostgreSQL | ms-ticket-cripto | Wallets, contratos, minteos |
 | `ms_ticket_user` | PostgreSQL | ms-ticket-user | Usuarios, perfiles, roles |
 
 #### Servicios Externos
@@ -195,12 +195,19 @@ Comprador → fr-ticket → gateway-ticket → ms-ticket-management
 
 ## Estado del Workspace
 
+### Backend Services
+
 | Proyecto | Estado | Completitud | Notas |
 |----------|--------|-------------|-------|
-| `gateway-ticket` | ✅ Operativo | 95% | Routing configurado para user y management. Faltan rutas para payment y cripto. |
-| `ms-ticket-user` | ✅ Operativo | 90% | Auth, registro, perfil implementados. Integracion Keycloak funcional. |
-| `ms-ticket-management` | ✅ Operativo | 90% | Catalogo, eventos, checkout, QR implementados. |
-| `ms-ticket-payment` | ✅ Operativo | 85% | Pagos, reembolsos, estado implementados. |
-| `ms-ticket-cripto` | ✅ Operativo | 85% | Wallets, contratos, minteo implementados. |
-| `fr-ticket-admin` | ✅ Operativo | 70% | Panel admin con Refine. CRUD eventos, usuarios. |
-| `fr-ticket` | 🚧 Pendiente | 0% | Solo existe carpeta con README vacio. |
+| `gateway-ticket` | ✅ Operativo | 100% | Routing configurado para todos los microservicios (user, management, payment, cripto). OAuth2 Resource Server con Keycloak. |
+| `ms-ticket-user` | ✅ Operativo | 90% | Auth, registro, perfil implementados. Integracion Keycloak funcional. Admin CRUD de usuarios con roles y estados. OpenAPI en `src/main/resources/openapi.yaml`. |
+| `ms-ticket-management` | ✅ Operativo | 90% | Catalogo, eventos, checkout, QR implementados. Specs SDD en `docs/specs/`. OpenAPI en `src/main/resources/openapi.yaml`. |
+| `ms-ticket-payment` | ✅ Operativo | 85% | Pagos, reembolsos, estado implementados. OpenAPI en `src/main/resources/openapi.yaml`. |
+| `ms-ticket-cripto` | ✅ Operativo | 85% | Wallets, contratos, minteo implementados. OpenAPI en `src/main/resources/openapi.yaml` con referencias a `openapi/`. |
+
+### Frontends
+
+| Proyecto | Estado | Completitud | Notas |
+|----------|--------|-------------|-------|
+| `fr-ticket` | ✅ Operativo | 75% | Portal publico con Next.js 15. Catalogo, detalle evento, login, registro, checkout, perfil, mis boletas, QR dinamico. Specs en `docs/specs/`. |
+| `fr-ticket-admin` | ✅ Operativo | 70% | Panel admin con Refine. CRUD eventos, usuarios. Specs en `docs/specs/`. README pendiente de actualizar. |

@@ -163,30 +163,57 @@
 
 **Responsabilidad:** Panel de administracion para gestion de eventos, usuarios, validacion QR y dashboard.
 
-**Funcionalidades:**
-- CRUD de eventos (crear, editar, publicar)
-- Gestion de imagenes de eventos (S3)
-- Listado y gestion de usuarios
+**Stack:** Next.js 15 + Refine + shadcn/ui + Tailwind CSS v4
+
+**Funcionalidades Implementadas:**
+- ✅ CRUD de eventos (crear, editar, publicar)
+- ✅ Listado y gestion de usuarios
+- ✅ Login con Keycloak
+- ✅ Panel de administracion con Refine
+
+**Funcionalidades Pendientes:**
 - Validacion de QR en puerta
 - Dashboard de ventas y estadisticas
+- Gestion de imagenes de eventos (S3)
+
+**Integracion:**
+- Consume APIs via Gateway en `http://localhost:8180`
+- JWT Bearer token en header `Authorization`
+- Rutas autenticadas: todas requieren rol `ADMINISTRADOR`
 
 ---
 
 ### 7. Public Portal Context
 
-**Frontend:** `fr-ticket` (PENDIENTE)
+**Frontend:** `fr-ticket` ✅ FUNCIONAL
 **Owner Tecnico:** Equipo Frontend
 **Owner Funcional:** Equipo de Producto
 
 **Responsabilidad:** Portal publico de venta de boletas para compradores.
 
-**Funcionalidades Planificadas:**
-- Catalogo publico de eventos
-- Detalle de evento con seleccion de ubicacion
-- Registro y login de usuarios
-- Checkout y pago
-- Perfil de usuario y "Mis Boletas"
-- Visualizacion de QR para validacion
+**Stack:** Next.js 15 + React 19 + TypeScript + Tailwind CSS v4 + Axios + Mercado Pago SDK
+
+**Funcionalidades Implementadas:**
+- ✅ Catalogo publico de eventos (home page con grid de eventos)
+- ✅ Detalle de evento con seleccion de ubicacion y cantidad
+- ✅ Registro y login de usuarios
+- ✅ Checkout con integracion Mercado Pago
+- ✅ Perfil de usuario y "Mis Boletas"
+- ✅ Visualizacion de QR dinamico para validacion
+- ✅ Proteccion de rutas autenticadas
+- ✅ Integracion con Gateway via API client centralizado
+
+**Variables de Entorno:**
+| Variable | Default | Descripcion |
+|----------|---------|-------------|
+| `NEXT_PUBLIC_API_URL` | `http://localhost:8180` | URL del API Gateway |
+| `NEXT_PUBLIC_MP_PUBLIC_KEY` | *(requerido)* | Public key de Mercado Pago |
+
+**Integracion:**
+- Consume APIs via Gateway en `http://localhost:8180`
+- Rutas publicas: `/v1/ms-ticket-management/events/**`
+- Rutas autenticadas: `/v1/ms-ticket-user/auth/**`, `/v1/ms-ticket-management/purchase/**`, `/v1/ms-ticket-management/users/*/tickets/**`
+- Token JWT almacenado en localStorage y propagado via header `Authorization`
 
 ---
 
@@ -231,7 +258,7 @@
 │  ┌──────────────────────┐    ┌──────────────────────┐                                      │
 │  │   Admin Portal       │    │   Public Portal      │                                      │
 │  │   (fr-ticket-admin)  │    │   (fr-ticket)        │                                      │
-│  │                      │    │   [PENDIENTE]        │                                      │
+│  │                      │    │   [FUNCIONAL]        │                                      │
 │  └──────────────────────┘    └──────────────────────┘                                      │
 │           │                            │                                                   │
 │           └────────────┬───────────────┘                                                   │

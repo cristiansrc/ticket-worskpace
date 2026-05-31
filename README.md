@@ -8,20 +8,51 @@ El sistema sigue una arquitectura de microservicios con API Gateway, frontends s
 
 ```
 ┌─────────────┐     ┌─────────────────────────────────────────────────────┐
-│  Comprador  │────▶│                                                     │
-└─────────────┘     │              Ticket Blockchain Portal                │
-                    │         (Gateway + Microservicios + Frontends)       │
+│  Comprador  │───▶│                                                     │
+└─────────────┘     │              Ticket Blockchain Portal               │
+                    │         (Gateway + Microservicios + Frontends)      │
 ┌─────────────┐     │                                                     │
-│Administrador│────▶│                                                     │
+│Administrador│───▶│                                                     │
 └─────────────┘     └──────────────────────┬──────────────────────────────┘
                                            │
-                    ┌──────────────────────┼──────────────────────────────┐
-                    │                      │                              │
-              ┌─────▼─────┐        ┌──────▼──────┐        ┌──────────────▼──────────────┐
-              │  Keycloak  │        │Mercado Pago │        │     Polygon Network         │
-              │  (Auth)    │        │  (Pagos)    │        │     (Blockchain/NFTs)       │
-              └───────────┘        └─────────────┘        └─────────────────────────────┘
+                     ┌─────────────────────┼──────────────────────────────┐
+                     │                     │                              │
+               ┌─────▼─────┐        ┌──────▼──────┐        ┌──────────────▼──────────────┐
+               │  Keycloak │        │Mercado Pago │        │     Polygon Network         │
+               │  (Auth)   │        │   (Pagos)   │        │     (Blockchain/NFTs)       │
+               └───────────┘        └─────────────┘        └─────────────────────────────┘
 ```
+
+## Inicio Rapido con Docker
+
+### 1. Configurar variables de entorno
+
+```bash
+cp .env.example .env
+# Editar .env con los valores necesarios
+```
+
+### 2. Levantar toda la infraestructura
+
+```bash
+docker compose up --build -d
+```
+
+### 3. Acceder a los servicios
+
+| Servicio | URL |
+|----------|-----|
+| Gateway | http://localhost:8180 |
+| Keycloak | http://localhost:8080 |
+| Portal Publico (Compradores) | http://localhost:3000 |
+| Admin Frontend | http://localhost:3001 |
+
+**Usuarios de prueba:**
+- admin / Admin123! (ADMINISTRADOR)
+- validador / Validador123! (VALIDADOR)
+- comprador / Comprador123! (COMPRADOR)
+
+Para mas detalles, ver [infra/docker/README.md](infra/docker/README.md).
 
 ## Documentacion de Arquitectura
 
@@ -51,7 +82,7 @@ Toda la documentacion enterprise se encuentra en `docs/architecture/`:
 | Proyecto | Stack | Puerto | Estado |
 |----------|-------|--------|--------|
 | [fr-ticket-admin](projects/fr-ticket-admin) | Next.js + Refine + shadcn/ui | 3001 | ✅ Operativo |
-| [fr-ticket](projects/fr-ticket) | *(por definir)* | 3000 | 🚧 Pendiente |
+| [fr-ticket](projects/fr-ticket) | Next.js 15 + React 19 + Tailwind CSS v4 | 3000 | ✅ Operativo |
 
 ## Stack Tecnologico
 
